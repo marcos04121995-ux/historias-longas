@@ -1,0 +1,53 @@
+name: Renderizar fila (sem postar)
+
+# Gera todos os videos da fila/ ao mesmo tempo (um job por roteiro) e deixa para baixar em Artifacts.
+# Nao posta nada e nao move nenhum roteiro.
+on:
+  workflow_dispatch:
+    inputs:
+      provedor:
+        description: 'Vozes: edge (gratis) ou elevenlabs (gasta credito)'
+        default: 'edge'
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      roteiros: ${{ steps.l.outputs.roteiros }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "roteiros=$(ls fila/*.json | xargs -n1 basename | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
+
+  video:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        roteiro: ${{ fromJson(needs.lista.outputs.roteiros) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx remotion browser ensure
+      - name: Gerar ${{ matrix.roteiro }}
+        run: node scripts/montar.mjs "fila/${{ matrix.roteiro }}" --provedor ${{ github.event.inputs.provedor || 'edge' }}
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          MAX_CARACTERES: '30000'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.roteiro }}
+          path: |
+            saida/*/video.mp4
+            saida/*/thumb.jpg
+            saida/*/folha.png
+            saida/*/descricao.txt
+          retention-days: 7
+          if-no-files-found: ignore

@@ -1,0 +1,162 @@
+{
+  "slug": "celular-do-futuro",
+  "titulo": "E Se Você Recebesse Mensagens de Você Mesmo do Futuro?",
+  "tituloTela": "E se o seu celular recebesse mensagens do futuro?",
+  "descricao": "Um número desconhecido começa a te mandar avisos. Todos se realizam. O remetente? Você mesmo, daqui a 10 anos. E a última mensagem é um pedido que muda tudo.",
+  "hashtags": ["#ESeVoce", "#HistoriaAnimada", "#Futuro"],
+  "tags": ["e se", "historia animada", "viagem no tempo", "mensagens do futuro", "misterio"],
+  "duracaoAlvo": [12, 15],
+  "thumb": {"texto": "EU DO FUTURO ME AVISOU", "destaque": "NÃO ABRA A PORTA", "cena": 9},
+  "elenco": {
+    "narrador": {"voz": "Fernando Will - Narration & Storytelling", "edge": "pt-BR-AntonioNeural", "estabilidade": 0.45},
+    "voce": {"nome": "Você", "cor": "#3d7bff", "cabelo": "capuz", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "futuro": {"nome": "Você do futuro", "cor": "#9b6bff", "cabelo": "curto", "altura": 1.08, "voz": "Fernando Vieira - Articulate and Neutral", "edge": "pt-BR-AntonioNeural", "tomEdge": "-8Hz"},
+    "bia": {"nome": "Bia", "cor": "#ffcc33", "cabelo": "coque", "voz": "Raquel - Expressive and Energetic", "edge": "pt-BR-FranciscaNeural", "velocidadeEdge": 1.05},
+    "avo": {"nome": "Vô Jorge", "cor": "#a0785a", "cabelo": "chapeu", "tipo": "idoso", "voz": "Felipe Leao - Deep, Energetic, Powerful", "edge": "pt-BR-AntonioNeural", "tomEdge": "-14Hz", "velocidadeEdge": 0.92}
+  },
+  "capitulos": [
+    {"titulo": "Número desconhecido", "cenas": [
+      {"cenario": "quarto", "hora": "noite", "clima": "misterio", "personagens": [{"id": "voce", "x": 0.45}],
+       "falas": [
+        ["narrador", "São três e trinta e três da manhã quando seu celular acende sozinho. Número desconhecido. A mensagem diz apenas: amanhã, não pegue o ônibus das sete. Pegue o das sete e quinze. Confia em mim."],
+        ["voce", "Quem é? Isso é golpe?"],
+        ["narrador", "A resposta chega na hora: não é golpe. Eu sou você. Daqui a dez anos. Eu sei que parece loucura. Seu apelido secreto de infância era Bolinho, e você nunca contou isso pra ninguém."],
+        ["narrador", "Você fica olhando pra tela. É verdade. Ninguém sabe disso. Nem seus pais lembram. Você só ouviu esse apelido uma vez, da sua avó, antes dela partir."],
+        ["voce", "Tá. Isso é assustador. Muito assustador."]
+       ]},
+      {"cenario": "estrada", "hora": "dia", "clima": "tenso", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.3}],
+       "falas": [
+        ["narrador", "Na manhã seguinte, você decide testar. Fica no ponto, vê o ônibus das sete chegando, e não entra. Espera o das sete e quinze, sentindo-se a pessoa mais boba do planeta."],
+        ["narrador", "Vinte minutos depois, no caminho, você vê o ônibus das sete parado no acostamento, com o pneu estourado e todo mundo do lado de fora, esperando o conserto debaixo de uma garoa fina. Ninguém se machucou. Mas todo mundo vai chegar uma hora atrasado."],
+        ["voce", "Ele acertou. Eu acertei. Sei lá quem acertou."],
+        ["narrador", "No celular, uma nova mensagem: viu? Agora você acredita. Vou te ajudar a evitar alguns erros. Mas preciso que você siga tudo que eu disser."]
+       ]}
+    ]},
+    {"titulo": "Os avisos", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "feliz", "camera": "pan", "personagens": [{"id": "voce", "x": 0.3}, {"id": "bia", "x": 0.68, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Nas semanas seguintes, as mensagens viram rotina. Leve guarda-chuva hoje. Estude o capítulo quatro, cai na prova. Não come o pastel da cantina na quinta. Todas certas. Sem exceção."],
+        ["narrador", "Você tira a melhor nota da turma. Fica seco quando todo mundo se molha. E na quinta, quando metade da sala passa mal depois do pastel, você está ótimo, comendo uma maçã com cara de gênio."],
+        ["bia", "Como você sabia que ia chover? Tava um sol de rachar hoje cedo."],
+        ["voce", "Intuição. Eu sou muito intuitivo."],
+        ["bia", "Você? Intuitivo? Semana passada você entrou no banheiro feminino."]
+       ]},
+      {"cenario": "casa", "hora": "noite", "clima": "feliz", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.45}],
+       "falas": [
+        ["narrador", "Você começa a abusar um pouquinho. Pergunta qual série vai ser boa. Pergunta se o seu time vai ganhar. Pergunta se vale a pena cortar o cabelo daquele jeito que você viu na internet."],
+        ["narrador", "As respostas chegam cada vez mais secas. A série é boa. O time perde. E sobre o cabelo: não. Por favor. Eu tenho as fotos até hoje. Não."],
+        ["voce", "Nossa. Que grosso. Eu do futuro é meio chato, né?"],
+        ["narrador", "E quase dá pra sentir, do outro lado da tela, alguém dez anos mais velho revirando os olhos. Exatamente do mesmo jeito que você revira."]
+       ]},
+      {"cenario": "quarto", "hora": "noite", "clima": "misterio", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "A Bia é sua vizinha e sua melhor amiga. E você começa a reparar numa coisa estranha. O você do futuro nunca fala dela. Fala de provas, de chuva, de pastel. Mas quando você pergunta da Bia, ele muda de assunto."],
+        ["voce", "Por que você nunca fala da Bia? A gente ainda é amigo daqui a dez anos?"],
+        ["narrador", "A resposta demora quase uma hora. E quando chega, é curta: foca no que importa. Amanhã tem um teste de vaga de estágio no centro. Vá. Isso muda nossa vida."],
+        ["narrador", "Você olha pra mensagem por muito tempo. Pela primeira vez, ela não parece ajuda. Parece uma porta que alguém está tentando manter fechada."]
+       ]}
+    ]},
+    {"titulo": "A tentação", "cenas": [
+      {"cenario": "cidade", "hora": "noite", "clima": "misterio", "efeitos": ["neblina"], "camera": "pan", "personagens": [{"id": "voce", "x": 0.4}],
+       "falas": [
+        ["narrador", "Uma noite, você tem uma ideia que parece genial. Se o você do futuro sabe tudo que vai acontecer, ele também sabe os números da loteria. Uma mensagem. Seis números. E nunca mais ninguém da sua família precisa se preocupar com dinheiro."],
+        ["voce", "Me passa os números da loteria de sábado. Só dessa vez. Pela nossa família."],
+        ["narrador", "A resposta chega rápido, quase irritada: não. Eu tentei isso uma vez, em outra mensagem, pra outra versão de você. Ganhou. Contou pra todo mundo. Em seis meses, metade dos amigos só aparecia pra pedir dinheiro, e a outra metade sumiu. Dinheiro fácil compra muita coisa. Menos gente de verdade."],
+        ["voce", "Tá bom, tá bom. Era só uma ideia."]
+       ]},
+      {"cenario": "quarto", "hora": "noite", "clima": "sonho", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Você fica pensando nisso. Outra versão de você. Então já existiram outras. Quantas vezes o você do futuro tentou consertar a própria vida mandando mensagens pro passado? Quantos você diferentes leram essas mesmas palavras às três e trinta e três da manhã?"],
+        ["narrador", "E a pergunta mais assustadora de todas: se ele já tentou tantas vezes, por que ainda não deu certo? O que ele continua errando?"],
+        ["voce", "Talvez ele esteja tentando consertar a coisa errada."],
+        ["narrador", "Você não sabe ainda. Mas essa frase vai fazer todo o sentido em poucos dias."]
+       ]}
+    ]},
+    {"titulo": "O preço", "cenas": [
+      {"cenario": "cidade", "hora": "dia", "clima": "tenso", "camera": "afasta", "personagens": [{"id": "voce", "x": 0.4}],
+       "falas": [
+        ["narrador", "Você vai ao teste. Passa com facilidade, porque o você do futuro te contou exatamente quais perguntas iam cair. O gerente aperta sua mão e diz que você tem um futuro brilhante. Você sorri. Mas por dentro, alguma coisa incomoda."],
+        ["narrador", "Porque naquela mesma tarde, a Bia tinha te chamado pra ajudar a levar o avô dela ao médico. E você disse que não podia. Você nem pensou duas vezes. O futuro mandou ir no teste, e você foi."],
+        ["voce", "Foi só uma tarde. Ela entende."]
+       ]},
+      {"cenario": "vila", "hora": "tarde", "clima": "triste", "camera": "zoom", "personagens": [{"id": "bia", "x": 0.6, "olha": "esquerda"}, {"id": "voce", "x": 0.35}],
+       "falas": [
+        ["narrador", "Mas quando você chega em casa, a Bia está sentada na calçada, com os olhos vermelhos."],
+        ["bia", "O médico disse que o vô precisa operar o coração. Eu fiquei lá sozinha ouvindo tudo. Eu precisava de você lá."],
+        ["voce", "Bia, eu... eu tinha um compromisso importante."],
+        ["bia", "Mais importante do que eu? Faz um mês que você tá esquisito. Sempre sabe tudo, sempre ocupado, sempre olhando pro celular. Parece que você tá vivendo a vida de outra pessoa."],
+        ["narrador", "Ela levanta e entra em casa. E aquela frase fica girando na sua cabeça, como uma moeda que não para de rodar. Vivendo a vida de outra pessoa."]
+       ]}
+    ]},
+    {"titulo": "A pergunta", "cenas": [
+      {"cenario": "quarto", "hora": "madrugada", "clima": "misterio", "efeitos": ["chuva", "raio"], "camera": "tremor", "personagens": [{"id": "voce", "x": 0.5, "expr": "suor"}],
+       "falas": [
+        ["narrador", "Naquela noite, chove forte. Você digita a mensagem mais difícil da sua vida."],
+        ["voce", "Me fala a verdade. O que aconteceu com a Bia no futuro?"],
+        ["narrador", "Três e trinta e três da manhã. O celular acende. E pela primeira vez, a mensagem é longa."],
+        ["futuro", "Eu tenho tudo. O emprego, o apartamento, o carro. Tudo que planejei. Mas há oito anos, eu escolhi um teste de estágio em vez de estar com a Bia no hospital. Depois disso, eu sempre escolhi o trabalho. E ela foi se afastando. Hoje eu nem sei onde ela mora."],
+        ["futuro", "Eu achei que, se te ajudasse a ficar mais rico e mais rápido, eu ia ficar feliz. Mas eu só te ajudei a cometer o mesmo erro mais cedo."]
+       ]},
+      {"cenario": "quarto", "hora": "madrugada", "clima": "triste", "efeitos": ["chuva"], "camera": "zoom", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Você fica sentado no escuro, ouvindo a chuva. Todas aquelas mensagens certinhas, todos aqueles avisos perfeitos. Nenhum deles era sobre o que realmente importava."],
+        ["voce", "Então por que você mandou eu ir no teste hoje?"],
+        ["futuro", "Porque eu tava com medo. Medo de que, se você mudasse demais, eu deixasse de existir. Eu sou egoísta. Desculpa. Eu sou você, então acho que você também é um pouco."],
+        ["voce", "Valeu pela sinceridade. Eu acho."]
+       ]}
+    ]},
+    {"titulo": "A escolha", "cenas": [
+      {"cenario": "cidade", "hora": "dia", "clima": "tenso", "camera": "pan", "personagens": [{"id": "voce", "x": 0.4}],
+       "falas": [
+        ["narrador", "Na manhã seguinte, o gerente do estágio liga. Você começa na segunda-feira. Às oito em ponto. E segunda-feira é o dia da cirurgia do avô da Bia."],
+        ["narrador", "O celular vibra. Uma última mensagem do futuro: se você não for no estágio, tudo que eu construí pode desaparecer. Mas se for, você vira eu. A escolha é sua. De verdade, dessa vez."],
+        ["voce", "Pela primeira vez, ele não me disse o que fazer."],
+        ["narrador", "E você percebe que essa é a mensagem mais útil de todas. Porque ninguém, nem você mesmo, pode viver a sua vida no seu lugar."]
+       ]},
+      {"cenario": "vila", "hora": "tarde", "clima": "terno", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.35}, {"id": "bia", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você bate na porta da Bia. Ela abre com cara de quem não quer conversa."],
+        ["voce", "Segunda-feira eu vou com você no hospital. O dia inteiro. Já liguei pro estágio e pedi pra começar depois."],
+        ["bia", "E se eles não deixarem?"],
+        ["voce", "Então eu procuro outro estágio. Mas eu não acho outra Bia."],
+        ["narrador", "Ela tenta ficar brava. Não consegue. Dá um soco de leve no seu ombro, que é o jeito dela de dizer obrigada desde os oito anos de idade."]
+       ]}
+    ]},
+    {"titulo": "Segunda-feira", "cenas": [
+      {"cenario": "cidade", "hora": "dia", "clima": "tenso", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.35}, {"id": "bia", "x": 0.55, "olha": "esquerda"}, {"id": "avo", "x": 0.78, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Segunda-feira, seis da manhã. Vocês três chegam no hospital. O avô da Bia tenta fazer piada, mas as mãos dele tremem."],
+        ["avo", "Se eu não voltar, quero que vocês dois cuidem da minha horta. E não deixem a vizinha roubar meus tomates."],
+        ["bia", "Vô, para com isso. Você vai voltar."],
+        ["avo", "Eu sei, filha. Mas um velho tem direito a um drama de vez em quando."],
+        ["narrador", "A cirurgia dura seis horas. Você e a Bia ficam na sala de espera, dividindo um pacote de biscoito e uma garrafa de água, contando histórias de quando eram crianças e quebraram a janela da vizinha dos tomates."]
+       ]},
+      {"cenario": "cidade", "hora": "tarde", "clima": "feliz", "camera": "afasta", "personagens": [{"id": "voce", "x": 0.4}, {"id": "bia", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "No fim da tarde, o médico aparece sorrindo. Deu tudo certo. A Bia começa a chorar e rir ao mesmo tempo, e abraça você tão forte que seus óculos imaginários quase caem."],
+        ["bia", "Obrigada por ficar. Eu sei que você abriu mão de alguma coisa importante."],
+        ["voce", "Eu abri mão de uma coisa. Mas eu escolhi a importante."],
+        ["narrador", "No seu bolso, o celular vibra uma última vez."]
+       ]},
+      {"cenario": "vila", "hora": "noite", "clima": "terno", "efeitos": ["vagalumes"], "camera": "pan", "personagens": [{"id": "voce", "x": 0.4}, {"id": "bia", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Mas você não olha. Ainda não. Primeiro você acompanha a Bia até em casa, e vocês param na horta do avô dela, cheia de tomates que ainda estão verdes."],
+        ["bia", "Sabe o que é engraçado? Esse mês você parecia saber de tudo. E hoje, pela primeira vez, você parecia não saber de nada. Gostei mais de hoje."],
+        ["voce", "Eu também. Saber tudo é meio chato, na verdade. Tira a graça."],
+        ["bia", "Então promete uma coisa. Daqui pra frente, a gente descobre as coisas junto. Do jeito difícil."],
+        ["voce", "Prometo. Do jeito difícil."]
+       ]}
+    ]},
+    {"titulo": "A última mensagem", "cenas": [
+      {"cenario": "quarto", "hora": "madrugada", "clima": "sonho", "efeitos": ["vagalumes"], "camera": "zoom", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Três e trinta e três da manhã. O número desconhecido escreve de novo. Mas o tom é diferente. Mais leve. Quase feliz."],
+        ["futuro", "Eu não sei explicar, mas minhas lembranças estão mudando. Agora eu lembro de uma sala de espera, de um pacote de biscoito, de uma horta cheia de tomates. E lembro da Bia. Ela vem jantar aqui em casa amanhã. Faz dez anos que ela vem todo domingo."],
+        ["futuro", "Meu apartamento é menor. Meu carro é mais velho. E eu nunca estive tão feliz. Obrigado, Bolinho."],
+        ["narrador", "Você tenta responder. Mas a mensagem volta com um erro: número não existe. E você entende. Aquele você do futuro não existe mais. Agora existe outro. Um que você ainda vai construir, dia por dia, sem nenhum aviso."],
+        ["voce", "Tudo bem. Eu acho que eu prefiro descobrir sozinho."]
+       ]}
+    ]}
+  ],
+  "final": {"texto": "Que mensagem você mandaria pra você do passado?", "sub": "Comenta aqui embaixo", "clima": "terno", "fala": "E você? Que mensagem mandaria pra você mesmo do passado? Comenta aqui embaixo, e se inscreve pra próxima história."}
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "teste-curto",
+  "titulo": "E se você ouvisse os pensamentos da sua crush por 1 dia?",
+  "tituloTela": "E se você ouvisse os pensamentos da sua crush?",
+  "descricao": "Teste do motor de histórias longas.",
+  "hashtags": ["#ESeVoce", "#historia", "#animacao"],
+  "tags": ["e se", "historia animada", "crush"],
+  "duracaoAlvo": [0.5, 3],
+  "estilo": "sombra",
+  "thumb": {"texto": "OUVI O QUE ELA PENSA", "destaque": "1 DIA SÓ", "cena": 1},
+  "elenco": {
+    "narrador": {"voz": "Fernando Will - Narration & Storytelling", "edge": "pt-BR-AntonioNeural", "estabilidade": 0.45},
+    "voce": {"nome": "Você", "cor": "#3d7bff", "cabelo": "capuz", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "luna": {"nome": "Luna", "cor": "#ff4f8b", "cabelo": "longo", "laco": "#ff4f8b", "voz": "Bia - Versatile & Expressive", "edge": "pt-BR-FranciscaNeural"}
+  },
+  "capitulos": [
+    {"titulo": "O despertar", "cenas": [
+      {"cenario": "quarto", "hora": "dia", "clima": "sonho", "personagens": [{"id": "voce", "x": 0.45}],
+       "falas": [["narrador", "Você acorda numa segunda-feira normal. Mas quando sua mãe entra no quarto, você escuta uma voz que ela não disse em voz alta."],
+                 ["voce", "Espera... eu acabei de ouvir o que ela pensou?", {"antes": 0.2}]]}
+    ]},
+    {"titulo": "A escola", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "feliz", "personagens": [{"id": "voce", "x": 0.3}, {"id": "luna", "x": 0.68, "olha": "esquerda"}],
+       "falas": [["narrador", "Na escola, todo mundo pensa ao mesmo tempo. É um barulho infernal. Até que a Luna senta do seu lado e tudo fica em silêncio."],
+                 ["luna", "Oi. Você fez a lição de matemática?"],
+                 ["narrador", "E então você escuta o pensamento dela, bem baixinho: tomara que ele não perceba que eu ensaiei essa frase."]]}
+    ]},
+    {"titulo": "A verdade", "cenas": [
+      {"cenario": "cidade", "hora": "tarde", "clima": "terno", "efeitos": ["folhas"], "personagens": [{"id": "voce", "x": 0.4, "expr": "vergonha"}, {"id": "luna", "x": 0.6, "olha": "esquerda"}],
+       "falas": [["voce", "Luna... posso te contar uma coisa estranha?"],
+                 ["narrador", "Mas antes que você fale, o poder some. E pela primeira vez no dia, você não faz ideia do que ela está pensando."]]}
+    ]}
+  ],
+  "final": {"texto": "E você, contaria a verdade?", "sub": "Comenta aqui embaixo", "fala": "E você? Contaria a verdade pra ela? Comenta aqui embaixo."}
+}

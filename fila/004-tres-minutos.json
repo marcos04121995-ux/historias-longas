@@ -1,0 +1,151 @@
+{
+  "slug": "tres-minutos",
+  "titulo": "E Se Você Pudesse Voltar 1 Minuto no Tempo, Mas Só 3 Vezes?",
+  "tituloTela": "E se você pudesse voltar 1 minuto no tempo... só 3 vezes?",
+  "descricao": "Um relógio velho de uma feira. Três voltas de um minuto. Parece pouco, até você perceber que um minuto pode mudar uma vida inteira. Em quais momentos você usaria?",
+  "hashtags": ["#ESeVoce", "#HistoriaAnimada", "#ViagemNoTempo"],
+  "tags": ["e se", "historia animada", "voltar no tempo", "relogio magico", "escolhas"],
+  "duracaoAlvo": [12, 15],
+  "thumb": {"texto": "SÓ 3 CHANCES", "destaque": "1 MINUTO CADA", "cena": 0},
+  "elenco": {
+    "narrador": {"voz": "Fernando Will - Narration & Storytelling", "edge": "pt-BR-AntonioNeural", "estabilidade": 0.45},
+    "voce": {"nome": "Você", "cor": "#3d7bff", "cabelo": "capuz", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "vendedora": {"nome": "Dona Cida", "cor": "#8e44ad", "cabelo": "coque", "corCabelo": "#ddd", "tipo": "idoso", "voz": "Livia - Warm, Expressive and Calm", "edge": "pt-BR-FranciscaNeural", "tomEdge": "-10Hz", "velocidadeEdge": 0.92},
+    "mari": {"nome": "Mari", "cor": "#ff7a3d", "cabelo": "longo", "voz": "Bia - Versatile & Expressive", "edge": "pt-BR-FranciscaNeural"},
+    "irmao": {"nome": "Pedrinho", "cor": "#43c26b", "cabelo": "curto", "tipo": "crianca", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "tomEdge": "+30Hz", "velocidadeEdge": 1.1}
+  },
+  "capitulos": [
+    {"titulo": "O relógio", "cenas": [
+      {"cenario": "vila", "hora": "tarde", "clima": "misterio", "personagens": [{"id": "voce", "x": 0.35}, {"id": "vendedora", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Num domingo à tarde, numa feira de antiguidades, você para numa barraca que parece ter surgido do nada. Uma senhora de cabelo branco vende objetos estranhos: um guarda-chuva sem cabo, uma bússola que aponta pro sul, e um relógio de bolso dourado, parado em meio-dia."],
+        ["vendedora", "Esse aí não está à venda, querido. Esse aí escolhe o dono."],
+        ["voce", "Como assim, escolhe? É um relógio."],
+        ["vendedora", "Ele volta o tempo. Um minuto, cada vez que você aperta o botão. Mas só funciona três vezes. Depois disso, vira um relógio comum. E não adianta pedir a quarta."],
+        ["narrador", "Você ri. Ela não ri. Ela coloca o relógio na sua mão, fecha seus dedos em volta dele e diz uma frase que você só vai entender muito depois: escolha bem os seus minutos. A maioria das pessoas gasta com bobagem."]
+       ]},
+      {"cenario": "quarto", "hora": "noite", "clima": "sonho", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Quando você olha pra trás, a barraca não existe mais. No lugar dela, só um espaço vazio entre uma banca de discos e uma de pastel. Ninguém lembra de ter visto uma senhora de cabelo branco."],
+        ["narrador", "À noite, no quarto, você examina o relógio. Na tampa, gravado em letras finas, três pequenos círculos. Os três brilham, bem fraquinho, como brasas."],
+        ["voce", "Três círculos. Três chances. Ok. Se isso for real, eu não posso gastar com besteira."],
+        ["narrador", "Você promete a si mesmo que vai guardar os três minutos para momentos realmente importantes. Essa promessa dura exatamente dezesseis horas."]
+       ]}
+    ]},
+    {"titulo": "O primeiro minuto", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "acao", "camera": "tremor", "personagens": [{"id": "voce", "x": 0.35, "expr": "suor"}, {"id": "mari", "x": 0.68, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Segunda-feira, na escola. A Mari, a garota mais legal da turma, vem falar com você no corredor. Ela nunca vem falar com você. E você, em pânico total, tenta dizer oi e tudo bem ao mesmo tempo."],
+        ["voce", "Oibem!"],
+        ["mari", "Oi... bem? Você tá bem?"],
+        ["narrador", "E não para por aí. Você tenta se apoiar na parede, erra a parede, e derruba o extintor de incêndio no próprio pé. A Mari tenta não rir. Ela falha. O corredor inteiro também falha."],
+        ["narrador", "Sua mão vai sozinha até o bolso. Você aperta o botão. O mundo dá um solavanco, as cores se esticam como tinta molhada, e um círculo da tampa apaga."]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "feliz", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.35}, {"id": "mari", "x": 0.68, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Um minuto antes. Você está de novo no corredor. A Mari vem vindo. Você respira fundo. Fica longe do extintor."],
+        ["voce", "Oi, Mari. Tudo bem?"],
+        ["mari", "Oi! Tudo. Escuta, você manda bem em matemática, né? Topa estudar comigo pra prova de sexta?"],
+        ["voce", "Claro. Topo. Com certeza. Sim."],
+        ["narrador", "Deu certo. Mas no caminho pra casa, você olha pra tampa do relógio, com um círculo apagado, e sente um gosto estranho na boca. Você gastou um minuto mágico, uma chance em três, por causa de um extintor. A senhora da feira tinha razão. Bobagem."]
+       ]}
+    ]},
+    {"titulo": "A semana dos quase", "cenas": [
+      {"cenario": "cidade", "hora": "dia", "clima": "feliz", "camera": "pan", "personagens": [{"id": "voce", "x": 0.4, "anda": 0.6}],
+       "falas": [
+        ["narrador", "Depois disso, você vira um especialista em não usar o relógio. E a vida fica cheia de quases. Você quase usa quando erra o pênalti na educação física. Quase usa quando manda uma figurinha errada no grupo da família. Quase usa quando pisa num chiclete com o tênis novo."],
+        ["narrador", "Toda vez, sua mão vai até o bolso. E toda vez, você lembra: ainda faltam dois. E se aparecer alguma coisa realmente importante amanhã?"],
+        ["voce", "Chiclete no tênis não é emergência. Chiclete no tênis não é emergência. Respira."],
+        ["narrador", "E uma coisa curiosa acontece. Como você não pode desfazer os erros, começa a prestar mais atenção antes de cometê-los. Olha onde pisa. Lê a mensagem antes de mandar. Pensa antes de falar. O relógio, mesmo parado no bolso, está te ensinando alguma coisa."]
+       ]},
+      {"cenario": "casa", "hora": "tarde", "clima": "terno", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.35}, {"id": "mari", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Na quinta-feira, a Mari vem estudar na sua casa. Vocês passam três horas resolvendo equações, mas falam de tudo, menos de matemática. Ela conta que quer ser veterinária. Você conta que não faz ideia do que quer ser, e ela diz que tudo bem, que ninguém sabe direito."],
+        ["mari", "Sabe que no começo eu achei você meio esquisito? No corredor, você tinha uma cara de quem tava prestes a derrubar alguma coisa."],
+        ["voce", "Você não faz ideia de quanto isso é verdade."],
+        ["narrador", "Ela não entende a piada. Mas ri mesmo assim. E você percebe que, às vezes, as melhores coisas acontecem sem precisar de nenhum minuto extra."]
+       ]}
+    ]},
+    {"titulo": "A prova de sexta", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "tenso", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.4, "expr": "suor"}],
+       "falas": [
+        ["narrador", "Sexta-feira, prova de matemática. Você estudou com a Mari a semana inteira e está confiante. Até chegar na última questão. Você faz a conta, escreve a resposta à caneta, entrega a prova, e no exato segundo em que a folha sai da sua mão, percebe o erro. Você esqueceu de dividir por dois."],
+        ["narrador", "A professora ainda está recolhendo as provas na fileira da frente. Se você apertar o botão agora, volta um minuto. A prova volta pra sua mesa. Você corrige. Ninguém nunca vai saber."],
+        ["voce", "É só um ponto. Mas é a diferença entre nove e dez."],
+        ["narrador", "Sua mão vai até o bolso. O relógio está quente. Você sente os dois círculos brilhando, como se estivessem esperando."]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "terno", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.35}, {"id": "mari", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "E você solta o relógio. Nove é uma nota ótima. E um erro de divisão não é uma emergência. É só um erro. Do tipo que todo mundo comete, e aprende, e segue em frente."],
+        ["narrador", "Na semana seguinte, as notas saem. Você tira nove. A Mari tira quatro. Ela fica arrasada, olhando pra folha cheia de marcações vermelhas, como se o mundo tivesse acabado."],
+        ["mari", "Eu estudei tanto. Não adiantou nada."],
+        ["voce", "Adiantou sim. Vem cá. Olha, você errou a mesma coisa que eu. Esqueceu de dividir por dois. Seis vezes. Se você tivesse dividido, tirava oito e meio."],
+        ["mari", "Sério? Então eu sei a matéria. Eu só sou distraída."],
+        ["voce", "Bem-vinda ao clube. A gente faz camiseta."]
+       ]}
+    ]},
+    {"titulo": "O segundo minuto", "cenas": [
+      {"cenario": "cidade", "hora": "tarde", "clima": "tenso", "camera": "tremor", "personagens": [{"id": "voce", "x": 0.3, "expr": "susto"}, {"id": "irmao", "x": 0.6}],
+       "falas": [
+        ["narrador", "Sábado. Você está levando seu irmão mais novo, o Pedrinho, pra praça. Ele tem seis anos e a energia de uma usina nuclear. No meio do caminho, a bola dele escapa e rola pra rua."],
+        ["irmao", "Minha bola!"],
+        ["narrador", "Ele solta sua mão e corre atrás. Você vê o carro dobrando a esquina rápido demais. Tudo parece acontecer em câmera lenta. Você grita. O carro freia. O som do pneu no asfalto é a pior coisa que você já ouviu na vida."],
+        ["narrador", "Você não pensa. Seus dedos encontram o relógio antes do seu cérebro entender o que está acontecendo. O mundo se estica. O segundo círculo apaga."]
+       ]},
+      {"cenario": "cidade", "hora": "tarde", "clima": "terno", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.4}, {"id": "irmao", "x": 0.55}],
+       "falas": [
+        ["narrador", "Um minuto antes. Pedrinho está do seu lado, chutando a bola na calçada. Você se ajoelha, pega a bola, e segura a mão dele com tanta força que ele reclama."],
+        ["irmao", "Ai! Você tá apertando muito!"],
+        ["voce", "Desculpa. Hoje eu vou carregar a bola, tá? Só hoje."],
+        ["narrador", "O carro passa rápido pela esquina, exatamente como da outra vez. Mas não tem nenhuma bola na rua. Não tem nenhum menino. Só você, abraçando seu irmão no meio da calçada, sem conseguir explicar por que está chorando."],
+        ["irmao", "Por que você tá chorando? Foi porque eu falei que você aperta muito?"],
+        ["voce", "Foi. Exatamente isso. Vamos tomar sorvete."]
+       ]},
+      {"cenario": "casa", "hora": "noite", "clima": "triste", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.4}, {"id": "irmao", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Em casa, ninguém sabe de nada. Seus pais perguntam como foi a praça. O Pedrinho conta que você comprou sorvete de três bolas pra ele e que você estava esquisito. Todo mundo ri. Você ri junto. Mas por dentro, ainda escuta o som do pneu no asfalto."],
+        ["narrador", "Existe uma solidão estranha em salvar alguém e ninguém saber. Ninguém pra agradecer, ninguém pra entender. Só você, carregando um minuto que não existiu pra mais ninguém."],
+        ["irmao", "Você vai me levar na praça de novo amanhã?"],
+        ["voce", "Vou. Todo sábado. Mas a bola fica comigo."],
+        ["narrador", "E aquele minuto, que só você lembra, vira o segredo mais importante da sua vida."]
+       ]}
+    ]},
+    {"titulo": "O último círculo", "cenas": [
+      {"cenario": "quarto", "hora": "noite", "clima": "misterio", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Naquela noite, você não consegue dormir. Fica olhando pro último círculo brilhando na tampa. Um minuto. Uma única chance. E agora você sabe o que um minuto pode valer."],
+        ["narrador", "Você pensa em todas as coisas que poderia consertar. O dia em que brigou com seu pai e disse coisas que não queria. A prova que tirou zero. O cachorro que fugiu quando você tinha oito anos. Mas o relógio só volta um minuto. Ele não conserta o passado distante. Só o agora."],
+        ["voce", "Então eu tenho que guardar. Pra um agora que valha a pena."],
+        ["narrador", "E é aí que começa o problema. Porque guardar uma coisa pra sempre também é um jeito de nunca usar."]
+       ]},
+      {"cenario": "cidade", "hora": "dia", "clima": "triste", "camera": "pan", "personagens": [{"id": "voce", "x": 0.4}],
+       "falas": [
+        ["narrador", "Os meses passam. O relógio vira um peso no seu bolso. Você fica com medo de viver qualquer coisa, porque sempre pode aparecer uma emergência maior amanhã. Você não vai na viagem da escola, porque e se acontecer alguma coisa. Não entra no time de vôlei, porque e se você se machucar."],
+        ["narrador", "Você está tão ocupado protegendo o último minuto, que esquece de viver todos os outros."],
+        ["mari", "Você anda tão sumido. Parece que tá sempre esperando alguma coisa dar errado."],
+        ["voce", "Eu tô. Acho que eu tô mesmo."]
+       ]}
+    ]},
+    {"titulo": "A feira", "cenas": [
+      {"cenario": "vila", "hora": "tarde", "clima": "sonho", "efeitos": ["poeira"], "camera": "afasta", "personagens": [{"id": "voce", "x": 0.35}, {"id": "vendedora", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Um ano depois, num domingo igualzinho àquele, você volta na feira. E a barraca está lá. No mesmo lugar onde não existia nada. A senhora de cabelo branco sorri como se estivesse te esperando."],
+        ["vendedora", "Ainda com um círculo aceso. Que interessante. A maioria das pessoas gasta os três na primeira semana."],
+        ["voce", "Eu tô guardando pra uma coisa importante. Mas eu não sei mais o que é importante. Eu tenho medo de gastar errado."],
+        ["vendedora", "Querido, o relógio nunca foi sobre voltar no tempo. Ele foi sobre você perceber quanto vale um minuto. Você usou um pra se salvar da vergonha, e outro pra salvar seu irmão. Qual dos dois você acha que valeu mais?"],
+        ["voce", "O do meu irmão. Óbvio."],
+        ["vendedora", "Então você já aprendeu. Agora devolve pro relógio a chance de ensinar outra pessoa."]
+       ]},
+      {"cenario": "vila", "hora": "tarde", "clima": "terno", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.4}, {"id": "mari", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você coloca o relógio na mesa dela. O último círculo ainda brilha. E, pela primeira vez em um ano, seu bolso fica leve. Quando você se vira pra ir embora, a Mari está ali, no meio da feira, com um sorvete em cada mão."],
+        ["mari", "Eu te vi entrando aqui. Trouxe um de morango, que é o seu. Acertei?"],
+        ["voce", "Acertou. Mari, sábado tem jogo de vôlei. Você vai?"],
+        ["mari", "Vou. Você vai jogar?"],
+        ["voce", "Vou. E se eu errar, eu erro. Faz parte."],
+        ["narrador", "Quando você olha pra trás, a barraca sumiu de novo. Mas tudo bem. Você não precisa mais de minutos extras. Precisa só viver bem os que já tem."]
+       ]}
+    ]}
+  ],
+  "final": {"texto": "Em que momento você usaria o seu minuto?", "sub": "Comenta aqui embaixo", "clima": "terno", "fala": "E você? Em que momento usaria o seu único minuto? Comenta aqui embaixo, e se inscreve pra próxima história."}
+}

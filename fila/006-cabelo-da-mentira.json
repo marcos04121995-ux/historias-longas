@@ -1,0 +1,141 @@
+{
+  "slug": "cabelo-da-mentira",
+  "titulo": "E Se Seu Cabelo Mudasse de Cor Toda Vez Que Você Mentisse?",
+  "tituloTela": "E se seu cabelo mudasse de cor toda vez que você mentisse?",
+  "descricao": "Uma mentirinha, cabelo verde. Uma mentira média, cabelo laranja. Uma mentira grande... ninguém sabe. Agora o mundo inteiro descobre quando alguém mente, e você é o primeiro a aparecer na escola com o cabelo roxo.",
+  "hashtags": ["#ESeVoce", "#HistoriaAnimada", "#Comedia"],
+  "tags": ["e se", "historia animada", "comedia", "mentira", "escola", "crush"],
+  "duracaoAlvo": [12, 15],
+  "thumb": {"texto": "MENTIU? CABELO ROXO", "destaque": "O MUNDO TODO", "cena": 2},
+  "elenco": {
+    "narrador": {"voz": "Fernando Will - Narration & Storytelling", "edge": "pt-BR-AntonioNeural", "estabilidade": 0.45},
+    "voce": {"nome": "Você", "cor": "#3d7bff", "cabelo": "capuz", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "voceRoxo": {"nome": "Você", "cor": "#3d7bff", "cabelo": "curto", "corCabelo": "#a64dff", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "pai": {"nome": "Pai", "cor": "#556b8d", "cabelo": "curto", "corCabelo": "#2ecc71", "altura": 1.08, "voz": "Felipe Leao - Deep, Energetic, Powerful", "edge": "pt-BR-AntonioNeural", "tomEdge": "-12Hz"},
+    "lara": {"nome": "Lara", "cor": "#ff4f8b", "cabelo": "longo", "laco": "#ff4f8b", "voz": "Bia - Versatile & Expressive", "edge": "pt-BR-FranciscaNeural"},
+    "diretor": {"nome": "Diretor", "cor": "#34495e", "cabelo": "careca", "altura": 1.1, "voz": "Fernando Vieira - Articulate and Neutral", "edge": "pt-BR-AntonioNeural", "tomEdge": "-18Hz", "velocidadeEdge": 0.95},
+    "reporter": {"nome": "Repórter", "cor": "#e67e22", "cabelo": "coque", "voz": "Fernanda - Formal, Polite and Direct", "edge": "pt-BR-FranciscaNeural", "velocidadeEdge": 1.06}
+  },
+  "capitulos": [
+    {"titulo": "A manhã colorida", "cenas": [
+      {"cenario": "casa", "hora": "dia", "clima": "feliz", "personagens": [{"id": "voceRoxo", "x": 0.35, "expr": "susto"}, {"id": "pai", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você acorda numa terça-feira, escova os dentes, olha no espelho e grita. Seu cabelo está roxo. Não um roxo discreto. Um roxo néon, de festa, de unicórnio, de marca-texto."],
+        ["narrador", "Você desce correndo pra cozinha. Seu pai está lendo o celular, tomando café, com o cabelo verde-limão. Ele olha pra você. Você olha pra ele. Vocês dois olham pra televisão, onde uma repórter de cabelo laranja explica o que está acontecendo."],
+        ["reporter", "Ainda não há explicação científica, mas o fenômeno já foi confirmado no mundo inteiro: desde a meia-noite, toda vez que uma pessoa mente, a cor do cabelo dela muda. Mentiras pequenas causam tons de verde. Mentiras médias, laranja. E mentiras grandes, roxo."],
+        ["pai", "Filho. Por que o seu cabelo tá roxo?"],
+        ["voceRoxo", "Ontem à noite você perguntou se eu tinha feito a lição. Eu disse que sim."],
+        ["pai", "E eu disse pra sua mãe que eu tinha lavado a louça. Então estamos quites."]
+       ]},
+      {"cenario": "cidade", "hora": "dia", "clima": "feliz", "camera": "pan", "personagens": [{"id": "voceRoxo", "x": 0.3, "anda": 0.7}],
+       "falas": [
+        ["narrador", "A cidade parece uma caixa de lápis de cor. O padeiro, que jurou a vida inteira que o pão era do dia, está com o cabelo laranja. O vizinho que diz que vai à academia todo dia está verde. Um político num outdoor, numa foto antiga, não mudou nada. Mas o homem na frente do outdoor, dizendo pro amigo que votou nele, ficou roxo na hora."],
+        ["narrador", "E você descobre a regra mais importante: a cor volta ao normal, aos pouquinhos, quando você conta a verdade sobre a mentira. Seu pai já está castanho de novo, depois de ligar pra sua mãe e confessar a louça."],
+        ["voceRoxo", "Então pra eu voltar ao normal, eu tenho que contar que não fiz a lição. Pra professora. Na frente de todo mundo."],
+        ["narrador", "Você decide que prefere ficar roxo pra sempre."]
+       ]}
+    ]},
+    {"titulo": "A escola arco-íris", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "acao", "camera": "tremor", "personagens": [{"id": "voceRoxo", "x": 0.3}, {"id": "lara", "x": 0.68, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "A escola é um caos absoluto. Ninguém consegue esconder nada. Uma menina diz que adorou o presente de aniversário da amiga e fica verde na hora. Um menino diz que não está com medo da prova e fica laranja até as sobrancelhas. A professora de português diz que ama corrigir redação e fica verde-limão."],
+        ["narrador", "E então a Lara chega. A Lara é a garota mais inteligente da sala, a pessoa que você gosta faz um ano, e ela está com o cabelo exatamente da cor normal. Preto, perfeito, sem nenhuma mentira."],
+        ["lara", "Nossa. Roxo? O que você aprontou?"],
+        ["voceRoxo", "Nada demais. Uma mentirinha. Bem pequena."],
+        ["narrador", "E nesse momento, uma mecha do seu cabelo fica ainda mais roxa. Brilhando. A sala inteira olha. A Lara cobre a boca pra não rir."],
+        ["lara", "Acabou de piorar, sabia?"]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "misterio", "camera": "zoom", "personagens": [{"id": "voceRoxo", "x": 0.35}, {"id": "lara", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Na aula, você tenta não falar nada. Nada mesmo. É o único jeito de não mentir. Mas a professora faz a chamada e pergunta se você trouxe a autorização assinada pro passeio. Você trouxe. Mas foi você que assinou. Com a letra da sua mãe."],
+        ["voceRoxo", "Trouxe sim, professora. Assinada pela minha mãe."],
+        ["narrador", "O roxo do seu cabelo fica tão forte que começa a brilhar no escuro. Literalmente. Alguém apaga a luz da sala só pra ver. A turma inteira aplaude."],
+        ["lara", "Eu nunca vi ninguém tão roxo. Você é tipo uma lenda."],
+        ["voceRoxo", "Isso é um elogio?"],
+        ["lara", "Não sei. Mas se eu disser que sim, vou ficar verde. Então não vou dizer."]
+       ]}
+    ]},
+    {"titulo": "O mundo sem mentira", "cenas": [
+      {"cenario": "cidade", "hora": "tarde", "clima": "epico", "camera": "afasta", "personagens": [{"id": "reporter", "x": 0.5}],
+       "falas": [
+        ["narrador", "Em uma semana, o mundo muda completamente. Propaganda de televisão vira uma coisa honesta e esquisita. Este hambúrguer não é igual ao da foto, diz o anúncio, mas é gostoso. Este carro gasta muita gasolina. Este shampoo não faz milagre."],
+        ["narrador", "Entrevista de emprego vira uma conversa sincera. Você é organizado? Mais ou menos. Trabalha bem em equipe? Só com pessoas legais. E as pessoas contratadas são exatamente as que disseram a verdade."],
+        ["reporter", "Especialistas afirmam que a semana registrou o menor número de golpes da história. Também registrou o maior número de términos de namoro."],
+        ["narrador", "E as lojas de tinta de cabelo vão à falência em três dias. Porque, descobriram rápido, não adianta pintar. A cor da mentira atravessa qualquer tinta."]
+       ]},
+      {"cenario": "casa", "hora": "noite", "clima": "terno", "camera": "zoom", "personagens": [{"id": "voceRoxo", "x": 0.35}, {"id": "pai", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Mas tem um lado que ninguém esperava. Em casa, as conversas ficam diferentes. Mais curtas, às vezes. Mais desconfortáveis. Mas mais verdadeiras."],
+        ["pai", "Filho. Posso te perguntar uma coisa? Você tá feliz na escola? E antes de responder, lembra que eu vou ver seu cabelo."],
+        ["narrador", "Você pensa em dizer que está tudo ótimo. Você sempre diz que está tudo ótimo. Mas agora não dá. Então você diz a verdade, pela primeira vez em muito tempo."],
+        ["voceRoxo", "Mais ou menos. Às vezes eu me sinto meio sozinho. E eu gosto de uma menina e não sei como falar."],
+        ["narrador", "Uma mecha do seu cabelo volta a ser castanha. Seu pai sorri, meio sem jeito, e pela primeira vez em anos vocês conversam até meia-noite."]
+       ]}
+    ]},
+    {"titulo": "O passeio", "cenas": [
+      {"cenario": "floresta", "hora": "dia", "clima": "feliz", "camera": "pan", "personagens": [{"id": "voceRoxo", "x": 0.3}, {"id": "lara", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "O passeio da escola é num parque ecológico. E é o passeio mais honesto da história. O guia diz que a trilha é tranquila e fica laranja na hora. Ninguém acredita mais nele. Com razão: a trilha tem quatro quilômetros de subida."],
+        ["narrador", "No meio do caminho, a Lara torce o pé numa pedra. Nada grave, mas dói. E você, sem pensar, oferece o seu ombro pra ela se apoiar o resto da trilha."],
+        ["lara", "Não precisa. Eu consigo sozinha."],
+        ["narrador", "Uma mecha do cabelo dela fica verde. Verde-clarinho, quase nada. Mas fica. Ela olha pro próprio cabelo refletido numa poça e suspira."],
+        ["lara", "Tá. Eu não consigo sozinha. Me ajuda."],
+        ["narrador", "E a mecha volta ao preto. É a primeira vez que você vê a Lara, a garota perfeita, admitir que precisa de alguém."]
+       ]},
+      {"cenario": "floresta", "hora": "tarde", "clima": "terno", "efeitos": ["vagalumes"], "camera": "zoom", "personagens": [{"id": "voceRoxo", "x": 0.4}, {"id": "lara", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Vocês ficam pra trás da turma, devagar, no ritmo do pé machucado. E com tempo de sobra, conversam. Sobre tudo. E como ninguém pode mentir, a conversa é diferente de qualquer outra que você já teve."],
+        ["lara", "Sabe por que meu cabelo nunca muda? Não é porque eu sou perfeita. É porque eu quase não falo. Eu tenho medo de falar alguma coisa errada. Então eu fico quieta."],
+        ["voceRoxo", "E eu falo demais e minto pra parecer interessante. Somos o oposto um do outro."],
+        ["lara", "Ou a gente se completa. Um fala menos, o outro fala mais verdade."],
+        ["narrador", "Você fica quieto, pra variar. E percebe que nem toda verdade precisa ser dita em voz alta. Algumas ficam perfeitas no silêncio."]
+       ]}
+    ]},
+    {"titulo": "A grande mentira", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "tenso", "camera": "tremor", "personagens": [{"id": "diretor", "x": 0.5}],
+       "falas": [
+        ["narrador", "Na semana seguinte, acontece uma coisa inesperada. O diretor da escola, um homem sério que ninguém nunca viu sorrir, aparece no pátio pra dar um aviso. E o cabelo dele, que ele não tem, porque ele é careca, começa a brilhar. A careca inteira fica roxa."],
+        ["diretor", "Informo que a escola não tem dinheiro para consertar a quadra este ano. Lamento muito."],
+        ["narrador", "Roxo néon. Roxo de unicórnio. Roxo de alerta máximo. Seiscentos alunos olham pra cabeça do diretor ao mesmo tempo. Ele percebe. Fica vermelho. E a careca fica roxa e vermelha, como um semáforo confuso."],
+        ["voceRoxo", "Gente. Se ele mentiu sobre o dinheiro... onde tá o dinheiro da quadra?"]
+       ]},
+      {"cenario": "escola", "hora": "tarde", "clima": "misterio", "camera": "zoom", "personagens": [{"id": "voceRoxo", "x": 0.35}, {"id": "lara", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você e a Lara viram detetives. É fácil investigar num mundo onde ninguém consegue mentir. Vocês perguntam pra secretária. Ela fica verde. Perguntam pro tesoureiro. Ele fica laranja. Perguntam pro zelador, e ele, sem nenhuma cor mudando, conta tudo."],
+        ["lara", "Então o diretor guardou o dinheiro da quadra pra fazer uma festa surpresa de aposentadoria pro professor Osvaldo?"],
+        ["voceRoxo", "Ele mentiu pra fazer uma coisa boa. Isso conta como mentira?"],
+        ["narrador", "E essa pergunta fica no ar. Porque, até agora, o mundo achava que toda mentira era ruim, e toda verdade era boa. Mas e uma festa surpresa? E dizer que o desenho do seu irmão está lindo? E esconder um presente?"]
+       ]}
+    ]},
+    {"titulo": "As mentiras boas", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "feliz", "efeitos": ["poeira"], "camera": "afasta", "personagens": [{"id": "diretor", "x": 0.4}, {"id": "voceRoxo", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "No dia da festa, o professor Osvaldo entra no ginásio e encontra a escola inteira esperando por ele. Faixas, bolo, balões. Ele dá aula há quarenta anos. Ele chora. E todos os alunos que ajudaram a esconder a surpresa estão com o cabelo verde, laranja, colorido de todas as formas."],
+        ["diretor", "Eu peço desculpas pela mentira. Mas olhando pra cara dele agora, eu mentiria de novo."],
+        ["narrador", "E é aí que a coisa mais estranha acontece. A careca do diretor, roxa há uma semana, volta ao normal. E o cabelo de todo mundo que mentiu pra guardar a surpresa também. Ao mesmo tempo. Como se o universo tivesse entendido."],
+        ["voceRoxo", "Então as mentiras que protegem uma alegria não contam. Faz sentido."]
+       ]},
+      {"cenario": "cidade", "hora": "tarde", "clima": "terno", "efeitos": ["folhas"], "camera": "fixo", "personagens": [{"id": "voceRoxo", "x": 0.4}, {"id": "lara", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Mas o seu cabelo continua roxo. Porque a sua mentira não protegia alegria nenhuma. Ela protegia só o seu medo. E agora você sabe o que precisa fazer."],
+        ["narrador", "No dia seguinte, você vai até a professora e conta tudo. A lição que você não fez. A assinatura falsa. Ela fica brava. Te dá uma advertência. E na frente da turma inteira, o seu cabelo volta, mecha por mecha, ao castanho normal."],
+        ["lara", "Ficou estranho. Eu já tinha me acostumado com o roxo."],
+        ["voceRoxo", "Posso pintar de roxo de propósito, se você quiser. Sem mentir."]
+       ]}
+    ]},
+    {"titulo": "A verdade final", "cenas": [
+      {"cenario": "cidade", "hora": "noite", "clima": "sonho", "efeitos": ["vagalumes"], "camera": "zoom", "personagens": [{"id": "voce", "x": 0.42}, {"id": "lara", "x": 0.58, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Vocês voltam juntos pra casa, como têm feito todos os dias desde a investigação. E você percebe que agora é o momento perfeito. Ela não pode mentir. Você não pode mentir. Qualquer coisa que vocês disserem vai ser verdade."],
+        ["voce", "Lara. Posso te perguntar uma coisa? Mas você tem que responder sinceramente. Até porque não tem escolha."],
+        ["lara", "Pode. Mas eu também vou te perguntar uma depois."],
+        ["voce", "Você gosta de mim? Tipo, de gostar?"],
+        ["narrador", "Ela fica em silêncio. E você olha pro cabelo dela, esperando qualquer sinal. Mas ele não muda. Porque ela ainda não disse nada."],
+        ["lara", "Gosto. Desde o dia em que você ficou roxo brilhando no escuro. Agora é minha vez. Você gosta de mim?"],
+        ["voce", "Gosto. Faz um ano."],
+        ["narrador", "Os dois cabelos continuam exatamente da mesma cor. Nenhum verde. Nenhum laranja. Nenhum roxo. E nunca uma cor normal pareceu tão bonita."]
+       ]}
+    ]}
+  ],
+  "final": {"texto": "De que cor seu cabelo estaria agora?", "sub": "Comenta aqui embaixo", "clima": "feliz", "fala": "E você? De que cor o seu cabelo estaria agora? Comenta aqui embaixo, e se inscreve pra próxima história."}
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "dez-anos-depois",
+  "titulo": "E Se Você Acordasse 10 Anos no Futuro, Casado Com Sua Crush?",
+  "tituloTela": "E se você acordasse 10 anos no futuro... casado com sua crush?",
+  "descricao": "Você dorme com 16 anos e acorda com 26. Tem um emprego, um apartamento e uma aliança no dedo. E ao seu lado, a garota que você nunca teve coragem de chamar pra conversar. O problema: você não lembra de nada do que viveu.",
+  "hashtags": ["#ESeVoce", "#HistoriaAnimada", "#Futuro"],
+  "tags": ["e se", "historia animada", "futuro", "casado com a crush", "viagem no tempo"],
+  "duracaoAlvo": [12, 15],
+  "thumb": {"texto": "ACORDEI CASADO", "destaque": "10 ANOS DEPOIS", "cena": 0},
+  "elenco": {
+    "narrador": {"voz": "Fernando Will - Narration & Storytelling", "edge": "pt-BR-AntonioNeural", "estabilidade": 0.45},
+    "voce": {"nome": "Você", "cor": "#3d7bff", "cabelo": "capuz", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "sofia": {"nome": "Sofia", "cor": "#ff8fb1", "cabelo": "longo", "corCabelo": "#3a2214", "voz": "Raquel - Expressive and Energetic", "edge": "pt-BR-FranciscaNeural"},
+    "gui": {"nome": "Gui", "cor": "#f39c12", "cabelo": "chapeu", "voz": "Felipe Leao - Deep, Energetic, Powerful", "edge": "pt-BR-AntonioNeural", "tomEdge": "-10Hz"},
+    "filha": {"nome": "Alice", "cor": "#ffd54f", "cabelo": "coque", "tipo": "crianca", "laco": "#ff4f8b", "voz": "Bia - Versatile & Expressive", "edge": "pt-BR-FranciscaNeural", "tomEdge": "+25Hz", "velocidadeEdge": 1.08}
+  },
+  "capitulos": [
+    {"titulo": "O despertador errado", "cenas": [
+      {"cenario": "quarto", "hora": "dia", "clima": "misterio", "personagens": [{"id": "voce", "x": 0.4, "expr": "susto"}],
+       "falas": [
+        ["narrador", "Você vai dormir numa sexta-feira à noite, com dezesseis anos, depois de passar duas horas olhando a foto de perfil da Sofia sem coragem de mandar um oi. E acorda com um despertador que você não conhece, num quarto que você nunca viu."],
+        ["narrador", "As paredes são cinza-claro. Tem um quadro de uma praia que você nunca visitou. E no criado-mudo, um celular enorme, com a data na tela: dez anos depois. Exatamente dez anos depois da noite em que você foi dormir."],
+        ["voce", "Calma. Isso é um sonho. Eu tô sonhando. Eu vou me beliscar."],
+        ["narrador", "Você se belisca. Dói. E aí você vê sua própria mão. Maior. Com uns pelos que não estavam lá ontem. E no dedo anelar, brilhando, uma aliança dourada."]
+       ]},
+      {"cenario": "casa", "hora": "dia", "clima": "sonho", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.35, "expr": "susto"}, {"id": "sofia", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você sai do quarto pé ante pé. Na cozinha, de costas, alguém prepara café cantarolando uma música que você não conhece. Ela se vira. E é ela. A Sofia. Dez anos mais velha, com o cabelo mais curto e um sorriso que você só tinha visto em fotos."],
+        ["sofia", "Bom dia, amor. Você dormiu demais. Hoje é aniversário da Alice, lembra? A gente tem que buscar o bolo às dez."],
+        ["voce", "Alice? Quem é Alice?"],
+        ["sofia", "Muito engraçado. Sua filha, gênio. A que fez cinco anos e quer uma festa de dinossauro."],
+        ["narrador", "Seu cérebro faz um barulho de computador desligando. Filha. Você tem uma filha. Você, que ontem à noite estava com medo de mandar um simples oi."]
+       ]}
+    ]},
+    {"titulo": "A estranha da casa", "cenas": [
+      {"cenario": "casa", "hora": "dia", "clima": "feliz", "camera": "pan", "personagens": [{"id": "filha", "x": 0.6, "olha": "esquerda"}, {"id": "voce", "x": 0.35}],
+       "falas": [
+        ["narrador", "Uma menininha de cinco anos entra correndo na cozinha, de pijama de dinossauro, e pula no seu colo como se fizesse isso todos os dias. Porque, aparentemente, ela faz."],
+        ["filha", "Papai! Hoje é meu aniversário! Você prometeu que ia ser o tiranossauro da festa!"],
+        ["voce", "Eu prometi isso?"],
+        ["filha", "Prometeu! Você sempre cumpre promessa. Você que disse."],
+        ["narrador", "Você olha pra ela. Ela tem os olhos da Sofia. E o seu nariz. Exatamente o seu nariz, aquele que você sempre achou grande demais. Nela, ele é perfeito."],
+        ["voce", "Então eu vou ser o tiranossauro. O maior tiranossauro que já existiu."]
+       ]},
+      {"cenario": "quarto", "hora": "dia", "clima": "misterio", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Mas por dentro, você está em pânico. Você não lembra de nada. Do namoro, do casamento, do nascimento da sua filha. Os dez melhores anos da sua vida, e você pulou todos eles."],
+        ["narrador", "Você se tranca no banheiro e começa a investigar o próprio celular. Fotos. Milhares de fotos. Você e a Sofia numa formatura. Vocês dois numa praia. Ela de vestido branco, você chorando num terno. Um bebê minúsculo no seu colo, num hospital."],
+        ["voce", "Eu vivi tudo isso. E não lembro de nada. É como ganhar um prêmio e alguém te contar que você já gastou."],
+        ["narrador", "E aí você acha uma pasta de vídeos chamada: para o eu de dezesseis anos. Você fica olhando pra ela, com o dedo tremendo sobre a tela."]
+       ]}
+    ]},
+    {"titulo": "O vídeo", "cenas": [
+      {"cenario": "quarto", "hora": "dia", "clima": "sonho", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Você abre. É um vídeo. E quem aparece é você. Você de vinte e seis anos, mais cansado, com uma pequena cicatriz na sobrancelha, falando direto pra câmera."],
+        ["narrador", "Ele diz que sabia que esse dia ia chegar. Que um velho numa loja de relógios contou pra ele, anos atrás, que um dia o garoto de dezesseis anos ia visitar o futuro por vinte e quatro horas. E que ele precisava deixar uma mensagem."],
+        ["narrador", "Ele diz: eu não vou te contar como as coisas aconteceram. Porque, se eu contar, você vai tentar repetir tudo igualzinho, e vai ficar com medo de errar. Só vou te contar uma coisa. Tudo isso começou com um oi. Um oi que você quase não mandou."],
+        ["voce", "Só isso? Um oi?"],
+        ["narrador", "E o vídeo termina com você do futuro sorrindo e dizendo: aproveita o dia. E não deixa a Alice comer o bolo antes dos parabéns. Ela sempre tenta."]
+       ]}
+    ]},
+    {"titulo": "O pior dia de aniversário", "cenas": [
+      {"cenario": "cidade", "hora": "dia", "clima": "acao", "camera": "tremor", "personagens": [{"id": "voce", "x": 0.4, "expr": "suor"}, {"id": "gui", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "O resto da manhã é um desastre. Você não sabe dirigir, então finge que está com dor nas costas e pede pra Sofia dirigir. Você não sabe onde fica a padaria do bolo. Não sabe o nome de nenhum vizinho. E quando um cara de chapéu laranja te abraça na rua, você não faz ideia de quem ele é."],
+        ["gui", "E aí, cunhado! Pronto pra virar tiranossauro? Trouxe a fantasia que você pediu."],
+        ["voce", "Cunhado. Claro. Oi... você."],
+        ["gui", "Gui. Seu cunhado. Irmão da Sofia. Seu melhor amigo há oito anos. Você bateu a cabeça?"],
+        ["voce", "Um pouquinho. Bem de leve."]
+       ]},
+      {"cenario": "escritorio", "hora": "dia", "clima": "misterio", "camera": "pan", "personagens": [{"id": "voce", "x": 0.4}],
+       "falas": [
+        ["narrador", "No meio do caminho, seu celular toca. Na tela: Chefe. Você atende com a voz mais adulta que consegue fazer."],
+        ["narrador", "Do outro lado, uma mulher agradece pelo projeto que você entregou ontem. Diz que a escola nova ficou linda. Que as crianças já estão usando a biblioteca. E que o prêmio de arquitetura sai na semana que vem."],
+        ["voce", "Arquitetura? Eu sou arquiteto?"],
+        ["narrador", "Você lembra que, com dezesseis anos, passava as aulas de matemática desenhando prédios no canto do caderno. Nunca mostrou pra ninguém. Achava que era só bobagem. E, pelo visto, não era. Alguém, em algum momento desses dez anos, acreditou naqueles desenhos. Talvez tenha sido você mesmo. Talvez tenha sido a Sofia."]
+       ]},
+      {"cenario": "casa", "hora": "tarde", "clima": "tenso", "camera": "zoom", "personagens": [{"id": "sofia", "x": 0.62, "olha": "esquerda"}, {"id": "voce", "x": 0.38}],
+       "falas": [
+        ["narrador", "No meio da arrumação da festa, a Sofia te puxa pra um canto. Ela está séria. Muito séria."],
+        ["sofia", "Você tá estranho o dia inteiro. Esqueceu o nome do meu irmão, esqueceu onde fica o banheiro da nossa casa, e me olha como se tivesse me conhecendo agora. O que tá acontecendo?"],
+        ["narrador", "Você pensa em mentir. Seria mais fácil. Mas você lembra do vídeo. Tudo começou com um oi. Com uma coisa simples e corajosa. E você decide ser corajoso de novo."],
+        ["voce", "Sofia, você não vai acreditar. Mas eu tenho dezesseis anos. Por dentro. Hoje de manhã eu acordei aqui e não lembro de nada desses dez anos."]
+       ]}
+    ]},
+    {"titulo": "O que ela sabia", "cenas": [
+      {"cenario": "casa", "hora": "tarde", "clima": "terno", "camera": "fixo", "personagens": [{"id": "sofia", "x": 0.6, "olha": "esquerda"}, {"id": "voce", "x": 0.4, "expr": "vergonha"}],
+       "falas": [
+        ["narrador", "Você espera que ela grite. Que ligue pra um médico. Que te expulse de casa. Mas em vez disso, ela começa a rir. Uma risada leve, de quem acabou de entender uma piada antiga."],
+        ["sofia", "Então era hoje. Ele me contou, sabia? Anos atrás. Disse que um dia você ia acordar com dezesseis anos e que eu não podia surtar. Achei que era uma das brincadeiras dele."],
+        ["voce", "Ele te contou? Eu te contei? Que confuso."],
+        ["sofia", "Quer saber como a gente começou? Eu vou te contar só um pedacinho. Você me mandou um oi às onze e quarenta e sete da noite. Eu estava olhando sua foto de perfil fazia duas horas, sem coragem de mandar nada. Você foi mais corajoso que eu."],
+        ["narrador", "Duas horas. Ela também estava olhando. Do outro lado da tela, na mesma noite, com o mesmo medo."]
+       ]},
+      {"cenario": "casa", "hora": "tarde", "clima": "feliz", "efeitos": ["poeira"], "camera": "afasta", "personagens": [{"id": "voce", "x": 0.3}, {"id": "filha", "x": 0.5}, {"id": "gui", "x": 0.72, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "A festa começa. Você veste a fantasia de tiranossauro, que é verde, enorme e tem bracinhos ridículos. Vinte crianças de cinco anos gritam quando você entra rugindo na sala. A Alice ri tanto que soluça."],
+        ["filha", "Papai, ruge mais alto! Mais alto!"],
+        ["narrador", "E você ruge. Ruge como nunca rugiu. E por algumas horas, você esquece que não lembra de nada. Porque não precisa lembrar pra sentir. Aquela risada, aquela bagunça, aquele bolo de dinossauro com a cauda já mordida por alguém que definitivamente tentou comer antes dos parabéns. É tudo seu."],
+        ["gui", "Nunca vi você tão animado numa festa. Parece que é a primeira vez."],
+        ["voce", "De certa forma, é."]
+       ]},
+      {"cenario": "casa", "hora": "noite", "clima": "terno", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.4}, {"id": "filha", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Depois dos parabéns, a Alice senta no seu colo, coberta de glacê até as orelhas, e faz a pergunta que você mais temia."],
+        ["filha", "Papai, conta de novo como você conheceu a mamãe. A história do oi."],
+        ["voce", "Hoje... hoje você conta pra mim. Eu quero ouvir do seu jeito."],
+        ["filha", "Tá bom. Era uma vez um menino muito medroso. Ele gostava de uma menina, mas tinha medo de falar. Aí um dia ele ficou corajoso e mandou um oi. E a menina respondeu oi. E eles ficaram mandando oi até virar namoro. E depois casamento. E depois eu. Fim."],
+        ["narrador", "É a história mais simples do mundo. E é a sua. Você não lembra de nenhum detalhe, mas a sua filha de cinco anos sabe de cor. Alguém contou essa história tantas vezes que ela virou conto de fadas."],
+        ["voce", "É uma ótima história. O menino medroso tem sorte."],
+        ["filha", "Não é sorte, papai. Você sempre diz que é coragem."]
+       ]}
+    ]},
+    {"titulo": "Meia-noite", "cenas": [
+      {"cenario": "cidade", "hora": "noite", "clima": "sonho", "efeitos": ["vagalumes"], "camera": "zoom", "personagens": [{"id": "voce", "x": 0.42}, {"id": "sofia", "x": 0.58, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "À noite, com a Alice dormindo abraçada num dinossauro de pelúcia, você e a Sofia sentam na varanda. A cidade brilha lá embaixo. Faltam dez minutos pra meia-noite. E você sente, de algum jeito, que o tempo está acabando."],
+        ["voce", "Acho que eu vou voltar. Pro meu quarto, com dezesseis anos. E vou ter que viver tudo isso do zero."],
+        ["sofia", "E isso te assusta?"],
+        ["voce", "Muito. E se eu fizer alguma coisa diferente? E se eu errar e nada disso acontecer?"],
+        ["sofia", "Então você vai viver outra coisa. Talvez melhor. Talvez pior. Mas vai ser sua. O futuro não é um lugar onde a gente chega. É uma coisa que a gente faz, um dia de cada vez."],
+        ["narrador", "Ela segura sua mão. A aliança brilha sob a luz da varanda. E o relógio da sala começa a bater as doze badaladas."]
+       ]}
+    ]},
+    {"titulo": "Onze e quarenta e sete", "cenas": [
+      {"cenario": "quarto", "hora": "noite", "clima": "terno", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Você abre os olhos. Seu quarto. Seu pôster velho na parede. Sua mão, de dezesseis anos, sem aliança, segurando o celular. Na tela, a foto de perfil da Sofia. E no canto, o relógio: onze e quarenta e seis da noite."],
+        ["narrador", "Foi um sonho? Foi real? Você nunca vai saber. Mas tem uma coisa que você sabe. Do outro lado dessa tela, agora mesmo, tem uma garota olhando pra sua foto há duas horas, sem coragem de mandar nada."],
+        ["voce", "Tudo começou com um oi."],
+        ["narrador", "Onze e quarenta e sete. Você digita. Oi. E envia. Antes que a coragem fuja. O coração batendo como se você tivesse corrido uma maratona fantasiado de tiranossauro."],
+        ["narrador", "Três pontinhos aparecem na tela. Ela está digitando. E você sorri, porque já sabe que os próximos dez anos vão ser os melhores da sua vida. Mesmo sem saber nada sobre eles. Principalmente por isso."]
+       ]}
+    ]}
+  ],
+  "final": {"texto": "O que você ia querer ver no seu futuro?", "sub": "Comenta aqui embaixo", "clima": "terno", "fala": "E você? O que ia querer ver se acordasse dez anos no futuro? Comenta aqui embaixo, e se inscreve pra próxima história."}
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "pensamentos-da-crush",
+  "titulo": "E Se Você Ouvisse os Pensamentos da Sua Crush Por 1 Dia?",
+  "tituloTela": "E se você ouvisse os pensamentos da sua crush?",
+  "descricao": "Você acorda ouvindo o que todo mundo pensa. Parece um superpoder, até você descobrir o que a Luna pensa de você... e o que você mesmo esconde.",
+  "hashtags": ["#ESeVoce", "#HistoriaAnimada", "#Crush"],
+  "tags": ["e se", "historia animada", "crush", "ler pensamentos", "superpoder", "historia de amor"],
+  "duracaoAlvo": [12, 15],
+  "thumb": {"texto": "OUVI O QUE ELA PENSA", "destaque": "SÓ POR 1 DIA", "cena": 4},
+  "elenco": {
+    "narrador": {"voz": "Fernando Will - Narration & Storytelling", "edge": "pt-BR-AntonioNeural", "estabilidade": 0.45},
+    "voce": {"nome": "Você", "cor": "#3d7bff", "cabelo": "capuz", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "luna": {"nome": "Luna", "cor": "#ff4f8b", "cabelo": "longo", "laco": "#ff4f8b", "voz": "Bia - Versatile & Expressive", "edge": "pt-BR-FranciscaNeural"},
+    "mae": {"nome": "Mãe", "cor": "#ffb84d", "cabelo": "coque", "voz": "Livia - Warm, Expressive and Calm", "edge": "pt-BR-FranciscaNeural", "tomEdge": "-6Hz"},
+    "caio": {"nome": "Caio", "cor": "#43c26b", "cabelo": "curto", "voz": "Felipe Leao - Deep, Energetic, Powerful", "edge": "pt-BR-AntonioNeural", "tomEdge": "-10Hz"}
+  },
+  "capitulos": [
+    {"titulo": "O despertar", "cenas": [
+      {"cenario": "quarto", "hora": "dia", "clima": "sonho", "personagens": [{"id": "voce", "x": 0.45}],
+       "falas": [
+        ["narrador", "Você acorda numa segunda-feira absolutamente normal. O despertador toca, você aperta soneca três vezes, e promete pra si mesmo que hoje vai ser diferente. Mal sabe você que hoje vai ser o dia mais diferente da sua vida."],
+        ["narrador", "Porque quando sua mãe abre a porta do quarto, a boca dela diz bom dia, filho. Mas dentro da sua cabeça, você escuta outra coisa, com a mesma voz dela."],
+        ["mae", "Bom dia, filho. O café tá na mesa."],
+        ["narrador", "E logo em seguida, sem ela mexer a boca: se ele se atrasar de novo, eu juro que vendo esse videogame."],
+        ["voce", "Mãe... você acabou de falar do meu videogame?", {"antes": 0.2}]
+       ]},
+      {"cenario": "casa", "hora": "dia", "clima": "misterio", "personagens": [{"id": "mae", "x": 0.62, "olha": "esquerda"}, {"id": "voce", "x": 0.35, "expr": "susto"}],
+       "falas": [
+        ["mae", "Que videogame? Eu falei do café. Anda, come logo."],
+        ["narrador", "Você senta na mesa e tenta entender. Seu pai lê o jornal, e você escuta, claro como um rádio: preciso lembrar de pagar a conta de luz. Seu irmão mais novo pensa em dinossauros. O cachorro, felizmente, não pensa em nada."],
+        ["narrador", "Você faz um teste. Olha pra sua mãe e pensa bem forte numa pergunta. Ela não reage. Então não é telepatia de mão dupla. Você só escuta. Ninguém escuta você."],
+        ["voce", "Tá. Ok. Eu leio mentes. Isso é normal. Totalmente normal."]
+       ]},
+      {"cenario": "cidade", "hora": "dia", "clima": "feliz", "camera": "pan", "personagens": [{"id": "voce", "x": 0.3, "anda": 0.7}],
+       "falas": [
+        ["narrador", "No caminho pra escola, a cidade vira um estádio lotado. Cada pessoa na rua carrega um pensamento diferente, e todos chegam ao mesmo tempo. Um homem pensa no aluguel. Uma senhora repete a lista do mercado. Um motorista xinga o trânsito em pensamento, com palavras que você nem sabia que existiam."],
+        ["narrador", "Você descobre uma regra importante: quanto mais perto a pessoa está, mais alto é o pensamento. Do outro lado da rua, vira um sussurro. Encostado em você no ônibus, vira um grito."],
+        ["voce", "Se isso durar pra sempre, eu vou enlouquecer antes do almoço."]
+       ]}
+    ]},
+    {"titulo": "A escola barulhenta", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "acao", "camera": "tremor", "personagens": [{"id": "voce", "x": 0.25, "expr": "suor"}, {"id": "caio", "x": 0.7, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "A sala de aula é o pior lugar possível. Trinta adolescentes pensando ao mesmo tempo. Alguém pensa na prova. Alguém pensa em pizza. Alguém pensa numa música e repete o mesmo refrão sem parar, e agora ele está preso na sua cabeça também."],
+        ["caio", "E aí, mano. Você tá com uma cara horrível. Dormiu mal?"],
+        ["narrador", "O Caio é seu melhor amigo desde os sete anos. E enquanto ele fala, você escuta o que ele pensa: espero que ele não pergunte do dinheiro que eu fiquei devendo."],
+        ["voce", "Caio. E aqueles vinte reais?"],
+        ["caio", "Que vinte reais? Ah... aqueles. Amanhã. Juro. Como você lembrou disso?"]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "sonho", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.3}, {"id": "luna", "x": 0.68, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "E então acontece uma coisa estranha. A porta abre, a Luna entra, e senta na carteira do seu lado. E todo o barulho da sala desaparece. Como se alguém tivesse abaixado o volume do mundo."],
+        ["narrador", "A Luna é a garota que você gosta desde o sexto ano. Você nunca contou pra ninguém. Nem pro Caio. Nem pro seu diário, porque você não tem diário, mas se tivesse, não contaria."],
+        ["luna", "Oi. Você fez a lição de matemática?"],
+        ["narrador", "E aí, bem baixinho, como alguém falando de dentro de uma concha, você escuta o pensamento dela: tomara que ele não perceba que eu ensaiei essa frase no espelho."]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "terno", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.35, "expr": "vergonha"}, {"id": "luna", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["voce", "Fiz. Quer copiar? Quer dizer... olhar. Comparar. Pra estudar."],
+        ["luna", "Pode ser. Valeu."],
+        ["narrador", "Ensaiou no espelho. A Luna ensaiou uma frase pra falar com você. Seu cérebro tenta processar essa informação e trava, como um computador velho abrindo um jogo pesado."],
+        ["narrador", "Durante a aula inteira, você tenta não prestar atenção nos pensamentos dela. Parece errado. Parece que você está lendo o diário de alguém sem permissão. Mas é impossível não ouvir. Ela pensa na mãe, que está doente. Pensa num desenho que quer terminar. E de vez em quando, pensa no seu nome."]
+       ]}
+    ]},
+    {"titulo": "A prova surpresa", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "tenso", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.3, "expr": "suor"}, {"id": "caio", "x": 0.7, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Depois do intervalo, o professor de história entra na sala com um sorriso que nunca é bom sinal. Prova surpresa. Vinte questões. Valendo nota. A sala inteira entra em pânico, e você escuta o pânico de todo mundo ao mesmo tempo, como um alarme de incêndio dentro do crânio."],
+        ["narrador", "Mas aí você percebe uma coisa. A menina da primeira fileira, a melhor aluna da escola, está pensando as respostas. Uma por uma. Questão um, letra C. Questão dois, letra A. É como ter um gabarito falando no seu ouvido."],
+        ["caio", "Mano, eu não estudei nada. Se eu tirar outra nota vermelha, meu pai me mata."],
+        ["voce", "Eu também não estudei."]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "misterio", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.4}],
+       "falas": [
+        ["narrador", "Seria tão fácil. Ninguém nunca ia descobrir. Não existe câmera que filme pensamento. Você segura a caneta, escuta a letra C, e quase marca."],
+        ["narrador", "Mas aí você imagina a menina da primeira fileira estudando até de madrugada pra saber aquelas respostas. E você copiando tudo em silêncio, sem ela nem saber. Não parece um superpoder. Parece um roubo."],
+        ["narrador", "Então você faz uma coisa que nunca fez antes. Você tampa os ouvidos com as mãos, mesmo sabendo que não adianta, e responde sozinho. Erra metade. Acerta a outra metade. E sai da sala com uma nota ruim e a consciência tranquila."],
+        ["voce", "Seis. Tirei seis. Mas pelo menos é um seis meu."]
+       ]}
+    ]},
+    {"titulo": "O que ela esconde", "cenas": [
+      {"cenario": "cidade", "hora": "tarde", "clima": "triste", "personagens": [{"id": "luna", "x": 0.6, "olha": "esquerda"}, {"id": "voce", "x": 0.3}],
+       "falas": [
+        ["narrador", "No intervalo, você vê a Luna sozinha num banco, longe de todo mundo. A boca dela sorri pras amigas que passam. Mas o pensamento dela é outro: se eu chorar aqui, todo mundo vai perguntar. Então eu não vou chorar."],
+        ["narrador", "Você lembra do que ouviu na aula. A mãe dela está doente. E ela nunca falou isso pra ninguém da escola."],
+        ["voce", "Oi. Posso sentar?"],
+        ["luna", "Claro. Aconteceu alguma coisa?"],
+        ["voce", "Não. Só achei que você podia querer companhia. Ou não. Se não quiser, eu saio."]
+       ]},
+      {"cenario": "cidade", "hora": "tarde", "clima": "terno", "efeitos": ["folhas"], "camera": "zoom", "personagens": [{"id": "luna", "x": 0.58, "olha": "esquerda"}, {"id": "voce", "x": 0.38}],
+       "falas": [
+        ["narrador", "Ela fica em silêncio. E dentro desse silêncio, você escuta: como ele sabia? Ninguém sabe. Será que dá pra perceber na minha cara?"],
+        ["luna", "Minha mãe tá no hospital. Faz duas semanas. Os médicos dizem que ela vai ficar bem, mas eu não consigo parar de pensar nisso."],
+        ["narrador", "E agora vem o problema. Você poderia dizer a coisa perfeita. Você sabe exatamente o que ela quer ouvir, porque está ouvindo. Seria fácil. Seria quase trapaça."],
+        ["voce", "Eu não sei o que dizer. Mas posso ficar aqui até o sinal tocar."],
+        ["narrador", "E pela primeira vez no dia, o pensamento dela fica quentinho, como uma luz acendendo: obrigada."]
+       ]}
+    ]},
+    {"titulo": "O lado ruim do poder", "cenas": [
+      {"cenario": "escola", "hora": "tarde", "clima": "tenso", "camera": "afasta", "personagens": [{"id": "voce", "x": 0.4, "expr": "suor"}, {"id": "caio", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Mas todo poder tem um preço. E o seu aparece na aula de educação física. Você escuta o que os outros pensam de você. E nem tudo é bonito."],
+        ["narrador", "Um colega pensa que você é chato. Outro pensa que você se acha. Uma menina da outra turma pensa que seu tênis é feio. E o pior de todos vem do Caio, enquanto ele ri de uma piada sua: às vezes ele só fala de si mesmo."],
+        ["voce", "Você acha que eu só falo de mim?"],
+        ["caio", "Quê? De onde você tirou isso? Eu não falei nada."],
+        ["narrador", "E é verdade. Ele não falou. Ele só pensou. E existe uma diferença enorme entre as duas coisas, que você está começando a entender."]
+       ]},
+      {"cenario": "quarto", "hora": "noite", "clima": "triste", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Todo mundo tem pensamentos que nunca deveria dizer. Pensamentos bobos, injustos, cansados. Pensamentos que aparecem e vão embora em um segundo. Você também tem. Hoje mesmo, você pensou que a lição de matemática era a coisa mais inútil do universo, e pensou que seu irmão era insuportável."],
+        ["narrador", "Mas você ama seu irmão. E você ama o Caio. Um pensamento não é uma pessoa inteira. É só um pedacinho, mostrado sem contexto."],
+        ["voce", "Então é por isso que ninguém deveria ouvir pensamentos. Não porque são feios. Porque são incompletos."]
+       ]},
+      {"cenario": "cidade", "hora": "noite", "clima": "terno", "camera": "pan", "personagens": [{"id": "voce", "x": 0.35}, {"id": "caio", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você manda mensagem pro Caio e marca na esquina de casa. Ele chega de chinelo, com cara de quem estava jogando."],
+        ["voce", "Cara, desculpa por hoje. Eu tava esquisito. E sobre falar só de mim... acho que às vezes eu falo mesmo."],
+        ["caio", "Que nada. Eu também falo. Ontem passei uma hora te explicando a história do meu time. Você nem torce pra futebol."],
+        ["narrador", "E enquanto ele ri, você escuta o pensamento dele, sem nenhum filtro: ele é meu melhor amigo. Simples assim. Nenhuma crítica escondida. Nenhuma frase bonita. Só isso. E vale mais do que qualquer elogio dito em voz alta."]
+       ]}
+    ]},
+    {"titulo": "O convite", "cenas": [
+      {"cenario": "cidade", "hora": "noite", "clima": "misterio", "efeitos": ["neblina"], "camera": "pan", "personagens": [{"id": "voce", "x": 0.3}],
+       "falas": [
+        ["narrador", "À noite, seu celular vibra. É uma mensagem da Luna: vou visitar minha mãe amanhã cedo. Você quer ir comigo? Se não puder, tudo bem."],
+        ["narrador", "Você lê a mensagem dezessete vezes. Escreve sim. Apaga. Escreve claro. Apaga. Escreve claro que sim, com ponto de exclamação. Apaga o ponto de exclamação. Coloca de novo. Envia."],
+        ["voce", "Por que é tão difícil mandar uma palavra?"],
+        ["narrador", "E percebe uma coisa engraçada. Você não precisou ler a mente dela pra receber esse convite. Ela simplesmente escreveu. Às vezes as pessoas dizem o que pensam. Só precisam de coragem."]
+       ]},
+      {"cenario": "cidade", "hora": "madrugada", "clima": "sonho", "efeitos": ["vagalumes"], "camera": "afasta", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Você não consegue dormir. Fica pensando no que vai acontecer amanhã. E aí vem uma pergunta que você não queria fazer: e se o poder continuar? E se você passar a vida inteira sabendo o que a Luna pensa, antes mesmo dela decidir falar?"],
+        ["narrador", "Seria como assistir um filme sabendo o final. Como abrir um presente que alguém já te contou o que tem dentro. Você teria certeza de tudo. E nunca mais teria surpresa nenhuma."],
+        ["voce", "Eu não quero saber tudo. Eu quero que ela me conte."]
+       ]}
+    ]},
+    {"titulo": "A verdade", "cenas": [
+      {"cenario": "cidade", "hora": "dia", "clima": "terno", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.35}, {"id": "luna", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Na manhã seguinte, vocês caminham juntos até o hospital. A mãe dela está melhor. Ela ri quando a Luna conta que você ficou do lado dela no banco a tarde inteira, sem dizer quase nada."],
+        ["narrador", "Na saída, a Luna para na calçada. Você escuta o pensamento dela começando: eu preciso falar, eu preciso falar, eu preciso..."],
+        ["voce", "Luna, espera. Posso te contar uma coisa estranha primeiro?"],
+        ["luna", "Pode. Você tá estranho desde ontem, de qualquer jeito."]
+       ]},
+      {"cenario": "cidade", "hora": "tarde", "clima": "terno", "efeitos": ["folhas"], "camera": "fixo", "personagens": [{"id": "voce", "x": 0.4, "expr": "vergonha"}, {"id": "luna", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você conta tudo. O despertador, a mãe, o Caio, os vinte reais, o banco, a frase ensaiada no espelho. Conta que ouviu sem querer. E pede desculpa."],
+        ["narrador", "E no exato momento em que você termina de falar, o poder some. O mundo fica silencioso. Pela primeira vez em dois dias, você olha pra Luna e não faz a menor ideia do que ela está pensando."],
+        ["luna", "Então você sabe que eu ensaiei aquela frase."],
+        ["voce", "Sei. Mas não sei o que você tá pensando agora. E sinceramente? Eu prefiro assim."],
+        ["luna", "Então eu vou ter que falar em voz alta. Eu gosto de você. Desde o sexto ano. E não ensaiei essa."]
+       ]},
+      {"cenario": "campo", "hora": "tarde", "clima": "feliz", "camera": "afasta", "personagens": [{"id": "voce", "x": 0.42}, {"id": "luna", "x": 0.58, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "E aquela frase, dita sem ensaio, tremendo um pouquinho, vale mais do que todos os pensamentos que você ouviu. Porque ela escolheu dizer. Ninguém roubou. Ninguém espiou."],
+        ["narrador", "Você aprendeu que ler mentes não é ler pessoas. Pensamentos são rascunhos. O que importa é o que a gente decide falar, e o que a gente decide fazer."],
+        ["voce", "Eu também gosto de você. E não ensaiei nada."],
+        ["luna", "Eu sei. Deu pra perceber pela sua cara."]
+       ]}
+    ]}
+  ],
+  "final": {"texto": "E você, ia querer ouvir o que pensam de você?", "sub": "Comenta aqui embaixo", "clima": "terno", "fala": "E você? Ia querer ouvir o que as pessoas pensam de você? Comenta aqui embaixo, e se inscreve pra próxima história."}
+}

@@ -1,0 +1,150 @@
+{
+  "slug": "preso-no-farol",
+  "titulo": "E Se Você Ficasse Preso Num Farol Por 7 Dias Com Sua Crush?",
+  "tituloTela": "E se você ficasse preso num farol por 7 dias?",
+  "descricao": "Uma excursão da escola, uma tempestade que ninguém previu e um farol no meio do mar. Sete dias, pouca comida, e a garota que você nunca teve coragem de chamar pra conversar.",
+  "hashtags": ["#ESeVoce", "#HistoriaAnimada", "#Sobrevivencia"],
+  "tags": ["e se", "historia animada", "sobrevivencia", "farol", "tempestade", "crush"],
+  "duracaoAlvo": [12, 15],
+  "thumb": {"texto": "7 DIAS PRESO NO FAROL", "destaque": "COM MINHA CRUSH", "cena": 2},
+  "elenco": {
+    "narrador": {"voz": "Fernando Will - Narration & Storytelling", "edge": "pt-BR-AntonioNeural", "estabilidade": 0.45},
+    "voce": {"nome": "Você", "cor": "#3d7bff", "cabelo": "capuz", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "nina": {"nome": "Nina", "cor": "#2ec4b6", "cabelo": "longo", "laco": "#2ec4b6", "voz": "Bia - Versatile & Expressive", "edge": "pt-BR-FranciscaNeural"},
+    "tomas": {"nome": "Seu Tomás", "cor": "#c0392b", "cabelo": "chapeu", "tipo": "idoso", "voz": "Felipe Leao - Deep, Energetic, Powerful", "edge": "pt-BR-AntonioNeural", "tomEdge": "-14Hz", "velocidadeEdge": 0.92}
+  },
+  "capitulos": [
+    {"titulo": "A excursão", "cenas": [
+      {"cenario": "mar", "hora": "dia", "clima": "feliz", "camera": "pan", "personagens": [{"id": "voce", "x": 0.3}, {"id": "nina", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você está num barco, no meio do mar, numa excursão da escola pra visitar um farol antigo. O professor de geografia fala sem parar sobre correntes marítimas. Ninguém está ouvindo. Todo mundo está tirando foto."],
+        ["narrador", "E sentada na ponta do barco, com o cabelo voando e um caderno de desenho no colo, está a Nina. Ela entrou na sua turma esse ano, quase não fala com ninguém, e desenha tudo que vê. Você já passou umas trezentas vezes perto dela pensando em dizer oi. Disse zero vezes."],
+        ["nina", "Você tá na minha luz."],
+        ["voce", "Ah. Desculpa. Eu sou péssimo em ser sombra. Quer dizer, em sair da frente."],
+        ["narrador", "Ela dá um meio sorriso. Você considera isso a maior vitória da sua vida até agora."]
+       ]},
+      {"cenario": "farol", "hora": "tarde", "clima": "misterio", "camera": "afasta", "personagens": [{"id": "tomas", "x": 0.3}, {"id": "voce", "x": 0.5}, {"id": "nina", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "O farol fica numa ilhota de pedra, a uma hora da costa. Quem recebe a turma é o Seu Tomás, o faroleiro. Ele tem setenta anos, um chapéu que parece mais velho que ele, e um jeito de olhar pro céu como quem lê um livro."],
+        ["tomas", "Bem-vindos. Subam devagar, são duzentos e doze degraus. E não toquem na lente, ela é mais velha que o avô de vocês."],
+        ["narrador", "Você e a Nina ficam por último na subida. Ela para pra desenhar a escada em espiral, e você para porque ela parou. Quando chegam lá em cima, a vista é absurda. O mar inteiro, brilhando até onde dá pra ver."],
+        ["nina", "Parece que a gente tá no fim do mundo."],
+        ["voce", "Se for o fim do mundo, pelo menos é bonito."]
+       ]},
+      {"cenario": "farol", "hora": "tarde", "clima": "tenso", "efeitos": ["neblina"], "camera": "tremor", "personagens": [{"id": "voce", "x": 0.4, "expr": "susto"}, {"id": "nina", "x": 0.6, "olha": "esquerda", "expr": "susto"}],
+       "falas": [
+        ["narrador", "É aí que vocês ouvem a buzina do barco. Uma, duas, três vezes. Vocês descem correndo os duzentos e doze degraus. Mas quando chegam na porta, o barco já está longe, sumindo na neblina que apareceu do nada."],
+        ["voce", "Ei! A gente tá aqui! Volta!"],
+        ["tomas", "Não adianta gritar, filho. O capitão viu a tempestade chegando e precisou sair. Ele deve ter achado que contou todo mundo."],
+        ["nina", "Ele vai voltar, né? Daqui a pouco?"],
+        ["narrador", "Seu Tomás olha pro céu. Lá no horizonte, as nuvens estão ficando pretas, como tinta derramada num papel."],
+        ["tomas", "Com esse céu? Ninguém volta aqui por uns bons dias."]
+       ]}
+    ]},
+    {"titulo": "Dia 1: a tempestade", "cenas": [
+      {"cenario": "farol", "hora": "noite", "clima": "acao", "efeitos": ["chuva", "raio"], "camera": "tremor", "personagens": [],
+       "falas": [
+        ["narrador", "A tempestade chega à noite. E não é uma tempestade comum. As ondas batem na ilhota com tanta força que o farol inteiro treme. A chuva vem de lado. Os trovões parecem explodir dentro do seu peito."],
+        ["narrador", "O rádio do Seu Tomás consegue falar com a guarda costeira por exatamente quarenta segundos antes de chiar e morrer. Mas é suficiente. Eles sabem que vocês estão ali. E sabem que não dá pra buscar ninguém enquanto o mar estiver assim."],
+        ["tomas", "Previsão de sete dias de tempestade. Sete. Faz trinta anos que eu não vejo uma assim."]
+       ]},
+      {"cenario": "bunker", "hora": "noite", "clima": "tenso", "efeitos": ["raio"], "camera": "zoom", "personagens": [{"id": "tomas", "x": 0.25}, {"id": "voce", "x": 0.5}, {"id": "nina", "x": 0.72, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "A despensa do farol é um quartinho de pedra no térreo. Seu Tomás faz o inventário em voz alta: doze latas de sardinha, três pacotes de bolacha, um saco de arroz, um vidro de mel e água de chuva no tanque."],
+        ["tomas", "Comida pra mim sozinho por duas semanas. Pra três pessoas, sete dias, se ninguém for guloso."],
+        ["voce", "Eu não sou guloso. Quer dizer, sou. Mas posso parar."],
+        ["nina", "Eu como pouco. Mas eu preciso avisar uma coisa. Eu tenho medo de escuro. Muito medo."],
+        ["narrador", "Ela diz isso olhando pro chão, como se fosse uma confissão terrível. E no exato momento, como se o universo tivesse ouvido, um raio derruba o gerador. E tudo fica preto."]
+       ]}
+    ]},
+    {"titulo": "Dia 2: a luz", "cenas": [
+      {"cenario": "bunker", "hora": "noite", "clima": "misterio", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.4}, {"id": "nina", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "No escuro absoluto, você escuta a respiração da Nina ficando rápida. Muito rápida. Você procura no bolso e acha a única coisa útil que trouxe: um chaveiro com uma lanterninha do tamanho de um dedo."],
+        ["voce", "Nina. Olha aqui. Tá vendo? Tem luz. Pequena, mas tem."],
+        ["nina", "Obrigada. Desculpa. Eu sei que é bobo ter medo de escuro com quinze anos."],
+        ["voce", "Não é bobo. Eu tenho medo de borboleta."],
+        ["nina", "De borboleta?"],
+        ["voce", "Elas voam sem padrão nenhum! Você nunca sabe pra onde vão! É desesperador!"],
+        ["narrador", "E pela primeira vez, a Nina ri de verdade. Uma risada alta, que ecoa nas paredes de pedra e espanta um pouco do escuro."]
+       ]},
+      {"cenario": "farol", "hora": "dia", "clima": "epico", "efeitos": ["chuva"], "camera": "afasta", "personagens": [{"id": "tomas", "x": 0.4}, {"id": "voce", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "De manhã, Seu Tomás explica o problema mais sério. Sem o gerador, a lâmpada do farol não acende. E sem o farol, os navios que estiverem perdidos na tempestade não vão enxergar as pedras."],
+        ["tomas", "Lá fora tem um cargueiro tentando chegar no porto. Eu ouvi no rádio antes de cair. Se esse farol não acender hoje à noite, ele bate nas pedras."],
+        ["voce", "E o que a gente faz?"],
+        ["tomas", "Antigamente, antes da eletricidade, a gente acendia o farol com querosene. Tem um tambor lá em cima. Mas o pavio velho apodreceu. E minhas mãos não são mais as mesmas."],
+        ["narrador", "Ele mostra as mãos. Tremem. Você olha pra Nina. Ela já está fazendo um desenho do mecanismo, com setas e anotações."]
+       ]}
+    ]},
+    {"titulo": "Dia 3: acender o farol", "cenas": [
+      {"cenario": "farol", "hora": "tarde", "clima": "acao", "efeitos": ["chuva", "raio"], "camera": "tremor", "personagens": [{"id": "voce", "x": 0.4, "expr": "suor"}, {"id": "nina", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "O plano é da Nina. Ela desenhou o mecanismo inteiro e achou a solução: fazer um pavio novo com as tiras de algodão de uma camiseta, trançadas bem apertado. A sua camiseta. A sua camiseta favorita, do seu desenho animado favorito."],
+        ["voce", "Não podia ser a camiseta do Seu Tomás?"],
+        ["nina", "A dele é de poliéster. Derrete. A sua é cem por cento algodão. Eu reparei na etiqueta no barco."],
+        ["voce", "Você reparou na etiqueta da minha camiseta?"],
+        ["nina", "Eu reparo em tudo. Eu desenho. Agora tira logo."],
+        ["narrador", "Vocês sobem os duzentos e doze degraus com o vento uivando nas janelas. Lá em cima, a sala da lente parece o interior de um diamante gigante. A Nina trança, você segura a lanterninha, e Seu Tomás grita instruções lá de baixo."]
+       ]},
+      {"cenario": "farol", "hora": "noite", "clima": "epico", "efeitos": ["chuva"], "camera": "zoom", "alvo": 0.8, "personagens": [],
+       "falas": [
+        ["narrador", "Às seis e meia da tarde, quando o céu já está completamente escuro, você risca o último fósforo seco da caixa. O pavio pega. A chama cresce. E a lente enorme pega aquela chaminha pequena e transforma num feixe de luz que corta a tempestade até o horizonte."],
+        ["narrador", "Uma hora depois, o rádio dá um chiado. Uma voz cortada, cheia de estática: aqui é o cargueiro Santa Clara. Avistamos o farol. Repito, avistamos o farol. Obrigado, quem quer que esteja aí."],
+        ["nina", "A gente conseguiu. A gente conseguiu de verdade!"],
+        ["narrador", "Ela te abraça. Você fica tão nervoso que esquece como se abraça e fica parado, igual a um poste. Mas ela não parece se importar."]
+       ]}
+    ]},
+    {"titulo": "Dias 4 e 5: as histórias", "cenas": [
+      {"cenario": "bunker", "hora": "noite", "clima": "terno", "efeitos": ["fogueira"], "camera": "zoom", "personagens": [{"id": "tomas", "x": 0.25}, {"id": "voce", "x": 0.72, "olha": "esquerda"}, {"id": "nina", "x": 0.85, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Nos dias seguintes, a rotina vira uma coisa estranhamente boa. De dia, vocês racionam a comida e consertam o que dá. À noite, vocês se revezam pra manter o farol aceso, e Seu Tomás conta histórias em volta de um fogareiro."],
+        ["tomas", "Em mil novecentos e noventa e um, uma baleia ficou três dias parada bem aí na frente. Eu cantava pra ela toda noite. No quarto dia ela foi embora. Acho que minha voz espantou."],
+        ["narrador", "Ele conta sobre a esposa, que morou com ele no farol por quarenta anos. Sobre como ela odiava a escada e mesmo assim subia todo dia pra levar café. Sobre como, depois que ela se foi, ele continuou subindo a escada todos os dias, levando duas xícaras."],
+        ["nina", "E o que o senhor faz com a segunda xícara?"],
+        ["tomas", "Deixo lá em cima. Pra luz. Ela gostava da luz."]
+       ]},
+      {"cenario": "farol", "hora": "madrugada", "clima": "sonho", "camera": "afasta", "personagens": [{"id": "voce", "x": 0.42}, {"id": "nina", "x": 0.58, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Na quinta noite, é a sua vez de vigiar a chama com a Nina. A chuva diminuiu, e pela primeira vez dá pra ver algumas estrelas entre as nuvens."],
+        ["nina", "Posso te mostrar uma coisa? Ninguém nunca viu."],
+        ["narrador", "Ela abre o caderno. Nas primeiras páginas, paisagens. Prédios, árvores, o mar. Mas no meio do caderno, você aparece. Você no barco. Você na escada. Você segurando a lanterninha. Você, sem camiseta, reclamando do pavio."],
+        ["voce", "Você me desenhou. Várias vezes."],
+        ["nina", "Eu desenho o que eu acho bonito. Não fica se achando."]
+       ]}
+    ]},
+    {"titulo": "Dia 6: o último fósforo", "cenas": [
+      {"cenario": "farol", "hora": "noite", "clima": "tenso", "efeitos": ["chuva", "raio"], "camera": "tremor", "personagens": [{"id": "voce", "x": 0.4, "expr": "suor"}, {"id": "tomas", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "No sexto dia, a tempestade volta com tudo. E uma rajada de vento quebra uma janela da sala da lente. A chama apaga. Os fósforos acabaram no terceiro dia. O isqueiro do Seu Tomás está molhado. E lá fora, o rádio avisa que tem um barco de pesca perdido na região."],
+        ["tomas", "Sem fogo, sem luz. Sem luz, aquele barco não acha o caminho."],
+        ["voce", "Tem que ter um jeito. Nina, você desenhou o farol inteiro. Tem alguma coisa?"],
+        ["nina", "Tem. A lente. Ela concentra luz. Se o sol aparecer amanhã cedo, a gente acende com o próprio sol. Mas o barco precisa aguentar até lá."],
+        ["narrador", "Então vocês fazem a única coisa possível. Passam a noite inteira lá em cima, piscando a lanterninha de chaveiro pela janela quebrada. Três curtas, três longas, três curtas. Socorro, em código. É uma luz minúscula. Mas é tudo que vocês têm."]
+       ]},
+      {"cenario": "farol", "hora": "madrugada", "clima": "epico", "camera": "zoom", "personagens": [],
+       "falas": [
+        ["narrador", "Às cinco e quarenta da manhã, as nuvens se abrem num rasgo. Um único raio de sol atravessa o céu e bate na lente. A Nina posiciona o pavio exatamente no ponto que ela calculou no caderno. Dez segundos. Vinte. Trinta. Uma fumacinha. E então, fogo."],
+        ["narrador", "Lá embaixo, no mar, um barco de pesca pequeno, castigado pela noite, vira o leme em direção à luz. Os pescadores acenam. Um deles grita alguma coisa que o vento leva embora. Mas não precisa ouvir. Dá pra entender."]
+       ]}
+    ]},
+    {"titulo": "Dia 7: o resgate", "cenas": [
+      {"cenario": "farol", "hora": "dia", "clima": "feliz", "camera": "afasta", "personagens": [{"id": "tomas", "x": 0.3}, {"id": "voce", "x": 0.5}, {"id": "nina", "x": 0.68, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "No sétimo dia, o mar finalmente acalma. O barco da guarda costeira aparece no horizonte, e atrás dele, o barco da escola, com o professor de geografia na proa, pálido como um fantasma."],
+        ["tomas", "Vocês dois vão voltar aqui um dia? Esse velho vai sentir falta de ter com quem falar."],
+        ["nina", "Todo verão. Prometo. E eu vou trazer café. Duas xícaras."],
+        ["narrador", "Seu Tomás não responde. Só ajeita o chapéu, bem devagar, do jeito que as pessoas fazem quando não querem que ninguém veja os olhos delas."]
+       ]},
+      {"cenario": "mar", "hora": "tarde", "clima": "terno", "camera": "pan", "personagens": [{"id": "voce", "x": 0.42}, {"id": "nina", "x": 0.58, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "No barco de volta, a turma inteira quer saber o que aconteceu. Vocês contam do farol, da tempestade, do cargueiro, do barco de pesca. Só não contam do caderno."],
+        ["voce", "Nina. Quando a gente voltar, você quer, sei lá, tomar um sorvete? Num lugar com luz. Muita luz. Zero borboletas."],
+        ["nina", "Eu estava esperando você perguntar desde o primeiro dia. Você demorou sete."],
+        ["voce", "Eu precisava de uma tempestade pra criar coragem."],
+        ["narrador", "E no caderno dela, na última página, tem um desenho novo. Dois bonequinhos no alto de um farol. E entre eles, uma luz pequena, do tamanho de um chaveiro, que iluminou tudo."]
+       ]}
+    ]}
+  ],
+  "final": {"texto": "Você sobreviveria 7 dias num farol?", "sub": "Comenta aqui embaixo", "clima": "terno", "fala": "E você? Sobreviveria sete dias preso num farol? Comenta aqui embaixo, e se inscreve pra próxima história."}
+}

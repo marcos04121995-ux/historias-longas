@@ -1,0 +1,6 @@
+node_modules/
+.segredos/
+trabalho/
+saida/
+cache-vozes/
+src/dados.json

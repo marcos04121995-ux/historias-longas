@@ -1,0 +1,151 @@
+{
+  "slug": "o-dia-apagado",
+  "titulo": "E Se Só Você Lembrasse de um Dia Que Foi Apagado do Mundo?",
+  "tituloTela": "E se só você lembrasse de um dia que foi apagado?",
+  "descricao": "Você acorda numa quinta-feira. Mas ontem também foi quinta-feira. O mundo inteiro esqueceu um dia, e só você lembra. E nesse dia apagado, aconteceu a coisa mais importante da sua vida.",
+  "hashtags": ["#ESeVoce", "#HistoriaAnimada", "#Misterio"],
+  "tags": ["e se", "historia animada", "misterio", "dia apagado", "memoria", "crush"],
+  "duracaoAlvo": [12, 15],
+  "thumb": {"texto": "O DIA QUE SUMIU", "destaque": "SÓ EU LEMBRO", "cena": 0},
+  "elenco": {
+    "narrador": {"voz": "Fernando Will - Narration & Storytelling", "edge": "pt-BR-AntonioNeural", "estabilidade": 0.45},
+    "voce": {"nome": "Você", "cor": "#3d7bff", "cabelo": "capuz", "voz": "Matheus - Young Brazilian Male", "edge": "pt-BR-AntonioNeural", "velocidadeEdge": 1.08, "tomEdge": "+8Hz"},
+    "clara": {"nome": "Clara", "cor": "#f5d142", "cabelo": "longo", "corCabelo": "#5a3a1a", "voz": "Bia - Versatile & Expressive", "edge": "pt-BR-FranciscaNeural"},
+    "teo": {"nome": "Téo", "cor": "#e0405a", "cabelo": "curto", "voz": "Felipe Leao - Deep, Energetic, Powerful", "edge": "pt-BR-AntonioNeural", "tomEdge": "-10Hz"},
+    "zelador": {"nome": "Seu Artur", "cor": "#7f8c8d", "cabelo": "careca", "tipo": "idoso", "voz": "Fernando Vieira - Articulate and Neutral", "edge": "pt-BR-AntonioNeural", "tomEdge": "-16Hz", "velocidadeEdge": 0.9}
+  },
+  "capitulos": [
+    {"titulo": "Quinta-feira, de novo", "cenas": [
+      {"cenario": "quarto", "hora": "dia", "clima": "misterio", "personagens": [{"id": "voce", "x": 0.45, "expr": "susto"}],
+       "falas": [
+        ["narrador", "Você acorda e olha o celular. Quinta-feira, catorze de março. O problema é que ontem também foi quinta-feira, catorze de março. Você tem certeza. Absoluta. Porque ontem foi o melhor dia da sua vida."],
+        ["narrador", "Ontem, a Clara, a garota que senta atrás de você desde o começo do ano, te parou na saída da escola e te deu um bilhete. E no bilhete estava escrito: sábado, cinema, às quatro? E vocês combinaram. E ela sorriu. E você voltou pra casa flutuando."],
+        ["voce", "Calma. Deve ser bug do celular. Só isso."],
+        ["narrador", "Mas na cozinha, o calendário da sua mãe também diz catorze. A televisão diz catorze. O jornal diz catorze. E sua mãe repete a mesma frase que disse ontem, palavra por palavra: não esquece o guarda-chuva, vai chover à tarde."]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "tenso", "camera": "pan", "personagens": [{"id": "voce", "x": 0.3}, {"id": "teo", "x": 0.68, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Na escola, tudo se repete. A mesma aula de química. O mesmo professor tropeçando no mesmo fio. A mesma piada ruim do Téo, seu melhor amigo, no mesmo intervalo."],
+        ["teo", "Sabe por que o livro de matemática é triste? Porque ele tem muitos problemas."],
+        ["voce", "Você contou essa ontem, Téo."],
+        ["teo", "Ontem? Ontem foi quarta. Eu inventei essa hoje de manhã, no banho. É inédita."],
+        ["narrador", "E aí você entende. Não é que o dia se repetiu. É que o dia de ontem foi apagado. O mundo pulou de volta pra antes dele, e todo mundo esqueceu. Todo mundo, menos você."]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "misterio", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.35}, {"id": "teo", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você decide testar. Se você lembra de tudo, então sabe o que vai acontecer. Daqui a dois minutos, a bola do futebol vai voar por cima do muro e acertar a janela da diretoria."],
+        ["voce", "Téo, aposto meu lanche que a bola vai acertar a janela da diretoria agora."],
+        ["teo", "Que bola? Ninguém tá chutando nada pra lá."],
+        ["narrador", "Um chute torto. Um assobio no ar. E o barulho de vidro rachando, seguido pelo grito da diretora. O Téo olha pra você com a boca aberta, segurando o próprio lanche como se fosse um tesouro."],
+        ["teo", "Como você sabia? Você é bruxo? Fala sério, você é bruxo?"],
+        ["voce", "Pior. Eu só lembro."]
+       ]},
+      {"cenario": "escola", "hora": "dia", "clima": "sonho", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.4}, {"id": "clara", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Na aula de artes, a Clara senta atrás de você, como sempre. Ontem, nessa mesma aula, ela tinha emprestado o lápis azul dela e dito que você desenhava nuvens muito quadradas. Foi a primeira conversa de verdade entre vocês."],
+        ["narrador", "Hoje, você espera. Ela não fala nada. Então você vira e pede o lápis azul. Ela empresta. Você desenha uma nuvem. Quadrada, de propósito."],
+        ["clara", "Que nuvem mais quadrada. Parece um tijolo voando."],
+        ["narrador", "Mesma frase. Mesmo sorriso. E você sente uma coisa estranha, meio triste e meio feliz ao mesmo tempo. Ela não lembra de ontem. Mas continua sendo exatamente ela."]
+       ]}
+    ]},
+    {"titulo": "O bilhete", "cenas": [
+      {"cenario": "escola", "hora": "tarde", "clima": "sonho", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.35}, {"id": "clara", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você passa o dia inteiro esperando a saída. Se tudo está se repetindo, a Clara vai te entregar o bilhete de novo. É só esperar."],
+        ["narrador", "Toca o sinal. Você vai até o portão, exatamente como ontem. A Clara vem andando, exatamente como ontem. Ela para do seu lado. Você prende a respiração."],
+        ["clara", "Tchau. Até amanhã."],
+        ["narrador", "E vai embora. Sem bilhete. Sem convite. Sem sorriso especial. Só um tchau educado, igual ao que ela dá pra todo mundo."],
+        ["voce", "Espera. Clara! Você não ia me dar uma coisa?"],
+        ["clara", "Eu? Acho que não. Você tá bem? Tá pálido."]
+       ]},
+      {"cenario": "cidade", "hora": "tarde", "clima": "triste", "efeitos": ["chuva"], "camera": "afasta", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "Começa a chover, exatamente como sua mãe disse. Você esqueceu o guarda-chuva, exatamente como ontem. E volta pra casa encharcado, pensando na pior pergunta possível."],
+        ["narrador", "E se o dia foi apagado justamente por causa disso? E se, por algum motivo, aquele convite não deveria ter acontecido? Ou pior: e se, sem lembrar de ontem, a Clara simplesmente não tiver mais vontade de te convidar?"],
+        ["voce", "Eu tive o melhor dia da minha vida. E ele não existe pra ninguém além de mim."]
+       ]}
+    ]},
+    {"titulo": "As pistas", "cenas": [
+      {"cenario": "quarto", "hora": "noite", "clima": "misterio", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.5}],
+       "falas": [
+        ["narrador", "À noite, você decide investigar. Se um dia inteiro sumiu, alguma coisa tem que ter sobrado. Uma marca. Uma pista. Você revira a mochila, os bolsos, a gaveta."],
+        ["narrador", "E no bolso da calça que você usou ontem, que agora está limpa e dobrada no armário, você encontra. Um papel amassado. A letra da Clara. Sábado, cinema, às quatro? E embaixo, um desenho pequenininho de uma pipoca sorrindo."],
+        ["voce", "Ele existe. O bilhete existe. Então ontem existiu de verdade."],
+        ["narrador", "Você segura aquele papel como se fosse feito de vidro. É a única prova no universo de que o dia apagado aconteceu. E se tem uma prova, talvez tenha mais."]
+       ]},
+      {"cenario": "escola", "hora": "noite", "clima": "misterio", "efeitos": ["poeira"], "camera": "zoom", "personagens": [{"id": "voce", "x": 0.35}, {"id": "zelador", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "No dia seguinte, que finalmente é sexta-feira, você chega cedo na escola. E encontra o Seu Artur, o zelador, varrendo o corredor. Ele está há quarenta anos nessa escola. E está olhando pra você de um jeito estranho."],
+        ["zelador", "Você também lembra, não é? Do dia catorze. O primeiro catorze."],
+        ["voce", "O senhor lembra?"],
+        ["zelador", "Lembro. Acontece de vez em quando. Uma vez a cada muitos anos, o mundo dá um soluço e apaga um dia. Ninguém sabe por quê. E sempre sobra uma pessoa que lembra. Dessa vez, sobraram duas."]
+       ]}
+    ]},
+    {"titulo": "O segredo do zelador", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "terno", "camera": "pan", "personagens": [{"id": "zelador", "x": 0.35}, {"id": "voce", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Seu Artur te leva até a salinha dele, atrás da quadra, e serve um café que mais parece água de feijão. E conta uma história."],
+        ["zelador", "Em mil novecentos e oitenta e três, eu tinha dezessete anos. Teve um dia apagado. E nesse dia, eu finalmente tive coragem de dizer pra uma moça que gostava dela. Ela disse que gostava de mim também. No dia seguinte, ela não lembrava de nada."],
+        ["voce", "E o que o senhor fez?"],
+        ["zelador", "Nada. Eu fiquei com medo. Pensei: se ela não lembra, talvez não fosse pra ser. Eu esperei o mundo me dar o dia de volta. E o mundo não devolveu. Ela se mudou de cidade no fim daquele ano."],
+        ["narrador", "Ele fica em silêncio, mexendo o café que ninguém vai beber."],
+        ["zelador", "O dia apagado não leva embora o que as pessoas sentem, menino. Só leva embora a coragem que elas tiveram. E coragem dá pra ter de novo."]
+       ]},
+      {"cenario": "cidade", "hora": "tarde", "clima": "sonho", "efeitos": ["folhas"], "camera": "afasta", "personagens": [{"id": "voce", "x": 0.5, "anda": 0.7}],
+       "falas": [
+        ["narrador", "Você sai da salinha pensando nisso. Se o sentimento não foi apagado, então a Clara ainda gosta de você. Ela só não lembra que já teve coragem de dizer. E você lembra."],
+        ["narrador", "Então talvez o dia apagado não seja uma injustiça. Talvez seja um convite. Ontem, foi a Clara quem deu o primeiro passo. Ela foi corajosa sozinha. Dessa vez, é a sua vez."],
+        ["voce", "Ela me chamou pro cinema uma vez. Agora eu chamo ela."]
+       ]}
+    ]},
+    {"titulo": "A sexta-feira", "cenas": [
+      {"cenario": "escola", "hora": "dia", "clima": "acao", "camera": "tremor", "personagens": [{"id": "voce", "x": 0.3, "expr": "suor"}, {"id": "teo", "x": 0.65, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você passa a manhã inteira ensaiando. No banheiro, na fila da cantina, na aula de inglês. O Téo percebe que tem alguma coisa errada quando você responde yes pra pergunta qual é a capital da França."],
+        ["teo", "Mano, você tá muito estranho. Fala logo o que é."],
+        ["voce", "Eu vou chamar a Clara pro cinema. Hoje. Na saída."],
+        ["teo", "Você? A Clara? Cara, eu tô orgulhoso. E com medo. Mas principalmente orgulhoso. Quer que eu fique por perto? Pra dar apoio moral?"],
+        ["voce", "Não. Por favor, fica bem longe. Tipo, em outro bairro."],
+        ["teo", "Justo."]
+       ]},
+      {"cenario": "escola", "hora": "tarde", "clima": "tenso", "camera": "zoom", "personagens": [{"id": "voce", "x": 0.38}, {"id": "clara", "x": 0.62, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Toca o sinal. Você vai até o portão. A Clara aparece. E toda a coragem que você juntou durante a manhã evapora como água numa frigideira."],
+        ["clara", "Ei. Você tá melhor? Ontem você parecia meio perdido."],
+        ["voce", "Tô. Clara, eu queria te perguntar uma coisa. Você... sábado... cinema... às quatro?"],
+        ["narrador", "Ela fica parada. Olhando pra você. Muito tempo. Tempo demais. Você já está planejando se mudar pra outro país."],
+        ["clara", "Que estranho. Eu ia te perguntar exatamente isso. Eu escrevi um bilhete ontem à noite e não tive coragem de entregar. Olha."],
+        ["narrador", "Ela tira um papel do bolso. A mesma letra. As mesmas palavras. A mesma pipoca sorridente. Escrito de novo, sem ela saber que já tinha escrito antes."]
+       ]}
+    ]},
+    {"titulo": "Os dois bilhetes", "cenas": [
+      {"cenario": "cidade", "hora": "tarde", "clima": "terno", "camera": "fixo", "personagens": [{"id": "voce", "x": 0.4, "expr": "vergonha"}, {"id": "clara", "x": 0.6, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Você tira o seu bilhete do bolso. O do dia apagado. E coloca do lado do dela. São idênticos. Até o amassado no canto parece igual."],
+        ["clara", "Como você tem isso? Eu nunca te entreguei. Eu tenho certeza."],
+        ["voce", "Se eu te contar, você vai achar que eu sou maluco."],
+        ["clara", "Eu já acho você um pouco maluco. Pode contar."],
+        ["narrador", "E você conta. O dia apagado, o calendário, a piada repetida do Téo, o Seu Artur e o café ruim. Ela escuta tudo sem interromper. E no final, em vez de rir, ela olha pros dois bilhetes por um bom tempo."],
+        ["clara", "Então eu tive coragem duas vezes. Uma que eu nem lembro. Isso é bom de saber."]
+       ]},
+      {"cenario": "escola", "hora": "tarde", "clima": "sonho", "camera": "afasta", "personagens": [{"id": "zelador", "x": 0.5}],
+       "falas": [
+        ["narrador", "No caminho de volta, você passa pela quadra e acena pro Seu Artur. Ele está sentado num banco, olhando pro celular com uma cara estranha. Na tela, uma rede social aberta, e uma foto de uma senhora de cabelo branco, sorrindo, numa cidade do litoral."],
+        ["zelador", "Quarenta e um anos. Você acha que é tarde demais pra mandar uma mensagem?"],
+        ["voce", "Seu Artur, o senhor mesmo disse. Coragem dá pra ter de novo."],
+        ["narrador", "Ele ri. Uma risada enferrujada, de quem não ri assim faz tempo. E começa a digitar, devagar, com um dedo só."]
+       ]}
+    ]},
+    {"titulo": "Sábado", "cenas": [
+      {"cenario": "cidade", "hora": "noite", "clima": "feliz", "efeitos": ["vagalumes"], "camera": "pan", "personagens": [{"id": "voce", "x": 0.42}, {"id": "clara", "x": 0.58, "olha": "esquerda"}],
+       "falas": [
+        ["narrador", "Sábado, quatro da tarde, o cinema está lotado. O filme é péssimo. Uma comédia romântica com um cachorro que fala. Vocês riem o filme inteiro, não das piadas, mas de como é ruim."],
+        ["clara", "Sabe o que eu acho? Talvez o mundo apague dias pra dar uma segunda chance pras pessoas que ficaram com medo."],
+        ["voce", "Ou talvez seja só um bug do universo."],
+        ["clara", "Também pode ser. Mas eu prefiro a minha versão."],
+        ["narrador", "E você também prefere. Na saída, ela guarda os dois bilhetes dentro da capinha do celular. O que ela lembra de ter escrito, e o que ela não lembra. Os dois são verdade. E nenhum mundo, nenhum soluço do universo, consegue apagar isso de novo."]
+       ]}
+    ]}
+  ],
+  "final": {"texto": "Se um dia seu fosse apagado, o que você faria de novo?", "sub": "Comenta aqui embaixo", "clima": "terno", "fala": "E você? Se um dia da sua vida fosse apagado, o que faria de novo? Comenta aqui embaixo, e se inscreve pra próxima história."}
+}

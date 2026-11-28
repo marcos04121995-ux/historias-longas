@@ -1,0 +1,24 @@
+{
+  "name": "historias-longas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Historias longas (5 a 7 min) para o YouTube: roteiro JSON -> vozes -> video 16:9 -> upload diario",
+  "scripts": {
+    "montar": "node scripts/montar.mjs",
+    "diario": "node scripts/diario.mjs",
+    "fila": "node scripts/fila.mjs",
+    "autorizar-youtube": "node scripts/autorizar.mjs",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "msedge-tts": "^2.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.31"
+  }
+}
