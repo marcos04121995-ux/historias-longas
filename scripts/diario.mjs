@@ -24,7 +24,7 @@ try {
     passo('Upload no YouTube');
     const v = await enviar({arquivo: r.video, titulo: r.meta.titulo, descricao: r.meta.descricao, tags: r.meta.tags, publicar: process.env.PUBLICAR || 'agora'});
     console.log(`  ${v.link} (${v.status?.privacyStatus})`);
-    if (v.status?.privacyStatus === 'private' && !process.env.PUBLICAR) console.log('  AVISO: o YouTube deixou o video PRIVADO. Projeto de API nao verificado: peca a auditoria no Google ou publique no Studio.');
+    if (v.status?.privacyStatus === 'private' && (process.env.PUBLICAR || 'agora') === 'agora') console.log('  AVISO: o YouTube deixou o video PRIVADO. Projeto de API nao verificado: peca a auditoria no Google ou publique no Studio.');
     try { await miniatura(v.id, r.thumb); console.log('  miniatura enviada'); } catch (e) { console.log('  ' + e.message); }
     Object.assign(reg, {youtube: v.id, link: v.link, status: v.status?.privacyStatus});
     renameSync(join(FILA, proximo), join(FEITOS, proximo));
