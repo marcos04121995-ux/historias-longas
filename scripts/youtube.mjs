@@ -7,15 +7,18 @@ import {SEG} from './util.mjs';
 
 export const ESCOPOS = ['https://www.googleapis.com/auth/youtube.upload', 'https://www.googleapis.com/auth/youtube.readonly'];
 
+/* limpa o que costuma vir junto ao colar no GitHub: espacos, quebras de linha, aspas e o rotulo "Valor:" */
+const limpo = (s) => (s || '').trim().replace(/^(valor|value)\s*:\s*/i, '').replace(/^["']|["']$/g, '').trim();
+
 export const cliente = () => {
-  if (process.env.YT_CLIENT_ID) return {client_id: process.env.YT_CLIENT_ID, client_secret: process.env.YT_CLIENT_SECRET};
+  if (process.env.YT_CLIENT_ID) return {client_id: limpo(process.env.YT_CLIENT_ID), client_secret: limpo(process.env.YT_CLIENT_SECRET)};
   const f = join(SEG, 'youtube-cliente.json');
   if (!existsSync(f)) throw new Error(`Falta ${f} (Google Cloud > Credenciais > ID do cliente OAuth > App para computador) ou as variaveis YT_CLIENT_ID/YT_CLIENT_SECRET.`);
   const j = JSON.parse(readFileSync(f, 'utf8'));
   return j.installed || j.web;
 };
 const refreshToken = () => {
-  if (process.env.YT_REFRESH_TOKEN) return process.env.YT_REFRESH_TOKEN;
+  if (process.env.YT_REFRESH_TOKEN) return limpo(process.env.YT_REFRESH_TOKEN);
   const f = join(SEG, 'youtube-token.json');
   if (!existsSync(f)) throw new Error('YouTube nao autorizado. Rode: npm run autorizar-youtube');
   return JSON.parse(readFileSync(f, 'utf8')).refresh_token;
@@ -25,6 +28,7 @@ const acesso = async () => {
   if (_tk && Date.now() < _tk.ate) return _tk.v;
   const c = cliente();
   const r = await (await fetch('https://oauth2.googleapis.com/token', {method: 'POST', body: new URLSearchParams({client_id: c.client_id, client_secret: c.client_secret, refresh_token: refreshToken(), grant_type: 'refresh_token'})})).json();
+  if (r.error === 'invalid_client') throw new Error(`YT_CLIENT_ID ou YT_CLIENT_SECRET errado (tamanhos recebidos: id ${c.client_id?.length ?? 0}, secret ${c.client_secret?.length ?? 0}; o certo e id 72 e secret 35). Cole de novo nos Secrets do GitHub.`);
   if (!r.access_token) throw new Error('Token do YouTube recusado (expirou ou foi revogado). Rode npm run autorizar-youtube e atualize o secret YT_REFRESH_TOKEN. ' + JSON.stringify(r));
   _tk = {v: r.access_token, ate: Date.now() + (r.expires_in - 120) * 1000};
   return _tk.v;
