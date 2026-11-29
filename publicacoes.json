@@ -10,5 +10,17 @@
     "link": "https://youtube.com/watch?v=C04fEEkWPBQ",
     "status": "private",
     "postado": true
+  },
+  {
+    "data": "2026-11-29T13:08:00.293Z",
+    "roteiro": "002-celular-do-futuro.json",
+    "titulo": "E Se Você Recebesse Mensagens de Você Mesmo do Futuro?",
+    "duracao": 736.8,
+    "provedor": "edge",
+    "caracteres": 9004,
+    "youtube": "FuNtc5Yu1yM",
+    "link": "https://youtube.com/watch?v=FuNtc5Yu1yM",
+    "status": "public",
+    "postado": true
   }
 ]
