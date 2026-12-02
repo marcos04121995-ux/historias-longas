@@ -46,5 +46,17 @@
     "link": "https://youtube.com/watch?v=o240-vy8i2E",
     "status": "public",
     "postado": true
+  },
+  {
+    "data": "2026-12-02T14:12:52.224Z",
+    "roteiro": "005-o-dia-apagado.json",
+    "titulo": "E Se Só Você Lembrasse de um Dia Que Foi Apagado do Mundo?",
+    "duracao": 714.83,
+    "provedor": "edge",
+    "caracteres": 8433,
+    "youtube": "2PkcXXWO97w",
+    "link": "https://youtube.com/watch?v=2PkcXXWO97w",
+    "status": "public",
+    "postado": true
   }
 ]
